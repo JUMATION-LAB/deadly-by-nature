@@ -411,5 +411,33 @@
       "https://www.usgs.gov/media/images/large-polar-bear",
       "https://www.usgs.gov/media/images/polar-bear-chukchi-sea"
     ]
+  },
+  {
+    "episode": 19,
+    "species": "Alligator mississippiensis",
+    "title": "American Alligator: The Jaws Beneath the Water",
+    "duration_seconds": 79.083,
+    "mp4_bytes": 14221481,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-019",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-019/episode-19.mp4",
+    "poster": "episode-19.jpg",
+    "captions": "episode-19.vtt",
+    "credits": "credits-19.txt",
+    "sources": [
+      "https://myfwc.com/wildlifehabitats/profiles/reptiles/alligator/",
+      "https://home.nps.gov/ever/learn/nature/alligator.htm",
+      "https://pubmed.ncbi.nlm.nih.gov/16696720/",
+      "https://myfwc.com/conservation/you-conserve/wildlife/alligators/",
+      "https://commons.wikimedia.org/wiki/File:American_alligator_in_the_Hillsborough_River%2C_Florida.webm",
+      "https://commons.wikimedia.org/wiki/File:Alligator_in_Florida.webm",
+      "https://commons.wikimedia.org/wiki/File:American_alligator_%28Alligator_mississippiensis%29_Swimming.webm",
+      "https://www.fws.gov/media/american-alligator-12",
+      "https://www.usgs.gov/media/images/american-alligator-close",
+      "https://www.fws.gov/media/american-alligator-water",
+      "https://www.usgs.gov/media/images/alligator",
+      "https://www.fws.gov/media/american-alligator-2",
+      "https://www.fws.gov/media/american-alligator-okefenokee-refuge"
+    ]
   }
 ]
