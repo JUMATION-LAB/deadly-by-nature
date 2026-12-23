@@ -1488,5 +1488,33 @@
       "https://doi.org/10.1371/journal.pone.0011331.g004",
       "https://doi.org/10.1371/journal.pone.0011331.s001"
     ]
+  },
+  {
+    "episode": 60,
+    "species": "Naja nivea",
+    "title": "Cape Cobra: Venom That Can Stop Your Breathing",
+    "duration_seconds": 90.125,
+    "mp4_bytes": 12642454,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-060",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-060/episode-60.mp4",
+    "poster": "episode-60.jpg",
+    "captions": "episode-60.vtt",
+    "credits": "credits-60.txt",
+    "sources": [
+      "https://www.sanbi.org/animal-of-the-week/cape-cobra/",
+      "https://www.africansnakebiteinstitute.com/snake/cape-cobra/",
+      "https://pubmed.ncbi.nlm.nih.gov/4035501/",
+      "https://www.mdpi.com/2072-6651/14/12/860",
+      "https://biodiversityadvisor.sanbi.org/search/detail/80979",
+      "https://www.inaturalist.org/photos/325326142",
+      "https://www.inaturalist.org/photos/449466343",
+      "https://www.inaturalist.org/photos/449466298",
+      "https://www.inaturalist.org/photos/462881664",
+      "https://www.inaturalist.org/photos/462882077",
+      "https://www.inaturalist.org/photos/347828820",
+      "https://www.inaturalist.org/photos/429543910",
+      "https://www.inaturalist.org/photos/631511521"
+    ]
   }
 ]
