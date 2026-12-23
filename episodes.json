@@ -2340,5 +2340,33 @@
       "https://www.inaturalist.org/photos/297954991",
       "https://www.inaturalist.org/photos/709330726"
     ]
+  },
+  {
+    "episode": 91,
+    "species": "Scolopendra gigantea",
+    "title": "Giant Centipede: The Monster That Hunts Bats",
+    "duration_seconds": 91.583,
+    "mp4_bytes": 9842003,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-091",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-091/episode-91.mp4",
+    "poster": "episode-91.jpg",
+    "captions": "episode-91.vtt",
+    "credits": "credits-91.txt",
+    "sources": [
+      "https://historianatural.unal.edu.co/expo1/escolopendra_eng.html",
+      "https://www.isprambiente.gov.it/files/doc-suoli/11zapparoli.pdf",
+      "https://animaldiversity.org/accounts/Scolopendra_gigantea/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8055589/",
+      "https://www.acq.osd.mil/eie/afpmb/docs/dveps/Caribbean.pdf",
+      "https://www.inaturalist.org/photos/50595617",
+      "https://www.inaturalist.org/photos/630339767",
+      "https://www.inaturalist.org/photos/663609339",
+      "https://www.inaturalist.org/photos/445075155",
+      "https://www.inaturalist.org/photos/445075163",
+      "https://www.inaturalist.org/photos/586172809",
+      "https://www.inaturalist.org/photos/586172913",
+      "https://www.inaturalist.org/photos/345054495"
+    ]
   }
 ]
