@@ -1594,5 +1594,33 @@
       "https://www.inaturalist.org/photos/608547037",
       "https://www.inaturalist.org/photos/608620227"
     ]
+  },
+  {
+    "episode": 64,
+    "species": "Glaucus atlanticus",
+    "title": "Blue Dragon Sea Slug: Tiny Dragon, Stolen Venom",
+    "duration_seconds": 88.042,
+    "mp4_bytes": 8272827,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-064",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-064/episode-64.mp4",
+    "poster": "episode-64.jpg",
+    "captions": "episode-64.vtt",
+    "credits": "credits-64.txt",
+    "sources": [
+      "https://www.nhm.ac.uk/discover/nudibranchs-psychedelic-thieves-of-the-sea.html",
+      "https://pubmed.ncbi.nlm.nih.gov/17742854/",
+      "https://www.boem.gov/newsroom/ocean-science-news/blue-dragon-sea-slug",
+      "https://www.marinespecies.org/aphia.php?id=140022&p=taxdetails",
+      "https://www.scielo.br/scielo.php?lng=en&nrm=iso&pid=S0001-37652019000100631&script=sci_arttext",
+      "https://www.inaturalist.org/photos/58105709",
+      "https://www.inaturalist.org/photos/58105776",
+      "https://www.inaturalist.org/photos/58105812",
+      "https://www.inaturalist.org/photos/175027232",
+      "https://www.inaturalist.org/photos/120936595",
+      "https://www.inaturalist.org/photos/436699490",
+      "https://www.inaturalist.org/photos/13634444",
+      "https://www.inaturalist.org/photos/544306293"
+    ]
   }
 ]
