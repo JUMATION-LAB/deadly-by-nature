@@ -186,5 +186,29 @@
       "https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_japonica.jpg",
       "https://commons.wikimedia.org/wiki/File:Asian_giant_hornet_%28Vespa_mandarinia%29.png"
     ]
+  },
+  {
+    "episode": 10,
+    "species": "Panthera leo",
+    "title": "African Lion: The Deadly King of the Savanna",
+    "duration_seconds": 80.667,
+    "mp4_bytes": 14894000,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-010",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-010/episode-10.mp4",
+    "poster": "episode-10.jpg",
+    "captions": "episode-10.vtt",
+    "credits": "credits-10.txt",
+    "sources": [
+      "https://animals.sandiegozoo.org/animals/lion",
+      "https://www.nature.com/articles/436927a",
+      "https://pubmed.ncbi.nlm.nih.gov/23869277/",
+      "https://commons.wikimedia.org/wiki/File:Lion_%28Panthera_leo%29_walking_on_the_road.webm",
+      "https://commons.wikimedia.org/wiki/File:Lions_%28Panthera_leo%29_pride_....webm",
+      "https://commons.wikimedia.org/wiki/File:Lion_%28Panthera_leo%29.webm",
+      "https://commons.wikimedia.org/wiki/File:Snarling_lion.jpg",
+      "https://commons.wikimedia.org/wiki/File:Panthera_leo_-Fort_Worth_Zoo%2C_Texas%2C_USA_-male-8a.jpg",
+      "https://commons.wikimedia.org/wiki/File:Lion_in_Queen_Elizabeth_National_Park_Uganda_01.jpg"
+    ]
   }
 ]
