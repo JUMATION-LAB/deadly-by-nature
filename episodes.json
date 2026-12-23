@@ -284,5 +284,31 @@
       "https://commons.wikimedia.org/wiki/File:Naja_sputatrix_44998639.jpg",
       "https://commons.wikimedia.org/wiki/File:Naja_sputa_130425-35137_tdp.JPG"
     ]
+  },
+  {
+    "episode": 14,
+    "species": "Carcharhinus leucas",
+    "title": "Bull Shark: The Shark That Can Enter Your River",
+    "duration_seconds": 76.417,
+    "mp4_bytes": 8236982,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-014",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-014/episode-14.mp4",
+    "poster": "episode-14.jpg",
+    "captions": "episode-14.vtt",
+    "credits": "credits-14.txt",
+    "sources": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bull-shark/",
+      "https://myfwc.com/research/saltwater/sharks-rays/shark-species/bull/",
+      "https://pubmed.ncbi.nlm.nih.gov/11371847/",
+      "https://commons.wikimedia.org/wiki/File:Bull_sharks_%28Carcharhinus_leucas%29_in_Mexico.webm",
+      "https://commons.wikimedia.org/wiki/File:A_female_Carcharhinus_leucas_at_the_Shark_Reef_Marine_Reserve%2C_Fiji_-_pone.0016597.s005.ogv",
+      "https://commons.wikimedia.org/wiki/File:A_female_Carcharhinus_leucas_at_the_Shark_Reef_Marine_Reserve%2C_Fiji_-_pone.0016597.s006.ogv",
+      "https://commons.wikimedia.org/wiki/File:Bull_shark-Carcharhinus_leucas_%2822654326197%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Carcharhinus_leucas_beqa.jpg",
+      "https://commons.wikimedia.org/wiki/File:Stierhaai_-_Carcharhinus_leucas.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bull_shark-Carcharhinus_leucas_%2823046808936%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bullshark_Beqa_Fiji_2007.jpg"
+    ]
   }
 ]
