@@ -2062,5 +2062,33 @@
       "https://www.inaturalist.org/photos/570328689",
       "https://www.usgs.gov/media/images/great-barracuda-sphyraena-barracuda"
     ]
+  },
+  {
+    "episode": 81,
+    "species": "Lonomia obliqua",
+    "title": "Lonomia Caterpillar: The Tiny Creature That Can Cause Internal Bleeding",
+    "duration_seconds": 94.167,
+    "mp4_bytes": 10617100,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-081",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-081/episode-81.mp4",
+    "poster": "episode-81.jpg",
+    "captions": "episode-81.vtt",
+    "credits": "credits-81.txt",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/26248250/",
+      "https://doi.org/10.1016/S0041-0101(01)00086-1",
+      "https://doi.org/10.1371/journal.pntd.0011063",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298901/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2443214/",
+      "https://www.inaturalist.org/photos/347361071",
+      "https://www.inaturalist.org/photos/347361039",
+      "https://www.inaturalist.org/photos/764021350",
+      "https://www.inaturalist.org/photos/172468914",
+      "https://www.inaturalist.org/photos/172468854",
+      "https://www.inaturalist.org/photos/345213240",
+      "https://www.inaturalist.org/photos/345213251",
+      "https://www.inaturalist.org/photos/641861038"
+    ]
   }
 ]
