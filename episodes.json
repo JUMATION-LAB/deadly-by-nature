@@ -2285,5 +2285,33 @@
       "https://www.inaturalist.org/photos/602197722",
       "https://www.inaturalist.org/photos/334289203"
     ]
+  },
+  {
+    "episode": 89,
+    "species": "Potamotrygon motoro",
+    "title": "River Stingray: The Hidden Venomous Spear",
+    "duration_seconds": 88.083,
+    "mp4_bytes": 7437899,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-089",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-089/episode-89.mp4",
+    "poster": "episode-89.jpg",
+    "captions": "episode-89.vtt",
+    "credits": "credits-89.txt",
+    "sources": [
+      "https://www.waikikiaquarium.org/experience/animal-guide/fishes/sharks-and-rays/freshwater-stingray/",
+      "https://www.georgiaaquarium.org/animal/motoro-ray-2/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6315956/",
+      "https://pubmed.ncbi.nlm.nih.gov/15033327/",
+      "https://www.scielo.br/j/rsbmt/a/DFTfk9NL84VYcnXgjQ5YGQc/?format=html&lang=en",
+      "https://www.inaturalist.org/photos/634206190",
+      "https://www.inaturalist.org/photos/634206168",
+      "https://www.inaturalist.org/photos/634206151",
+      "https://www.inaturalist.org/photos/52598823",
+      "https://www.inaturalist.org/photos/537096659",
+      "https://www.inaturalist.org/photos/260495008",
+      "https://www.inaturalist.org/photos/758060674",
+      "https://www.inaturalist.org/photos/537417244"
+    ]
   }
 ]
