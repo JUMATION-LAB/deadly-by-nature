@@ -2006,5 +2006,33 @@
       "https://www.inaturalist.org/photos/457026243",
       "https://www.inaturalist.org/photos/455786066"
     ]
+  },
+  {
+    "episode": 79,
+    "species": "Daboia russelii",
+    "title": "Russell's Viper: The Farm Predator Whose Venom Can Cause Kidney Failure",
+    "duration_seconds": 96.833,
+    "mp4_bytes": 10291484,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-079",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-079/episode-79.mp4",
+    "poster": "episode-79.jpg",
+    "captions": "episode-79.vtt",
+    "credits": "credits-79.txt",
+    "sources": [
+      "https://slma.lk/wp-content/uploads/2022/06/slma-sbg_2021-v3.2.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/15115100/",
+      "https://pubmed.ncbi.nlm.nih.gov/32067496/",
+      "https://doi.org/10.1371/journal.pone.0090198",
+      "https://www.sciencedirect.com/science/article/pii/S0041010121003056",
+      "https://www.inaturalist.org/photos/53030899",
+      "https://www.inaturalist.org/photos/165793765",
+      "https://www.inaturalist.org/photos/165793748",
+      "https://www.inaturalist.org/photos/92823438",
+      "https://www.inaturalist.org/photos/438863223",
+      "https://www.inaturalist.org/photos/89579382",
+      "https://www.inaturalist.org/photos/30649711",
+      "https://doi.org/10.1371/journal.pone.0090198.g001"
+    ]
   }
 ]
