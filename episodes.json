@@ -310,5 +310,32 @@
       "https://commons.wikimedia.org/wiki/File:Bull_shark-Carcharhinus_leucas_%2823046808936%29.jpg",
       "https://commons.wikimedia.org/wiki/File:Bullshark_Beqa_Fiji_2007.jpg"
     ]
+  },
+  {
+    "episode": 15,
+    "species": "Panthera tigris",
+    "title": "Tiger: The Giant That Hunts in Silence",
+    "duration_seconds": 83.792,
+    "mp4_bytes": 14837720,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-015",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-015/episode-15.mp4",
+    "poster": "episode-15.jpg",
+    "captions": "episode-15.vtt",
+    "credits": "credits-15.txt",
+    "sources": [
+      "https://nationalzoo.si.edu/animals/tiger",
+      "https://nationalzoo.si.edu/animals/news/just-how-big-are-tigers-what-does-tiger-poop-look-and-more-tiger-facts",
+      "https://pubmed.ncbi.nlm.nih.gov/23993646/",
+      "https://www.worldwildlife.org/species/tiger/",
+      "https://commons.wikimedia.org/wiki/File:Walking_Tiger_in_Zoo.webm",
+      "https://commons.wikimedia.org/wiki/File:Tiger_playing_with_a_piece_of_wood_in_a_pool.webm",
+      "https://commons.wikimedia.org/wiki/File:The_tiger_roars.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Ranthambore_National_Park.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bengal_Tiger_%28Ranthambore_National_Park%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Tiger_behind_trees.jpg",
+      "https://commons.wikimedia.org/wiki/File:Tiger_at_Bannerghatta.jpg",
+      "https://commons.wikimedia.org/wiki/File:Tiger_strolling.jpg"
+    ]
   }
 ]
