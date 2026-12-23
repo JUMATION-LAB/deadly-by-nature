@@ -261,5 +261,28 @@
       "https://commons.wikimedia.org/wiki/File:Black-widow-hourglass-eggsac-flowerpot.jpg",
       "https://commons.wikimedia.org/wiki/File:LatrodectusHesperusImmatureFemale.jpg"
     ]
+  },
+  {
+    "episode": 13,
+    "species": "Naja sputatrix",
+    "title": "Javan Spitting Cobra: It Doesn't Need to Bite",
+    "duration_seconds": 73.583,
+    "mp4_bytes": 9578529,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-013",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-013/episode-13.mp4",
+    "poster": "episode-13.jpg",
+    "captions": "episode-13.vtt",
+    "credits": "credits-13.txt",
+    "sources": [
+      "https://cites.org/sites/default/files/eng/com/ac/27/E-AC27-12-04.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/28159706/",
+      "https://cdn.who.int/media/docs/default-source/searo/india/health-topic-pdf/who-guidance-on-management-of-snakebites.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4529546/",
+      "https://commons.wikimedia.org/wiki/File:Demonstration_of_how_to_respond_to_an_encounter_with_a_spitting_cobra_%28Naja_sputatrix%29.webm",
+      "https://commons.wikimedia.org/wiki/File:Naja_sputatrix_381362309.jpg",
+      "https://commons.wikimedia.org/wiki/File:Naja_sputatrix_44998639.jpg",
+      "https://commons.wikimedia.org/wiki/File:Naja_sputa_130425-35137_tdp.JPG"
+    ]
   }
 ]
