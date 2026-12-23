@@ -572,5 +572,31 @@
       "https://commons.wikimedia.org/wiki/File:Pterois_volitans_%28Lionfish_-_Caribbean_invasive%29.jpg",
       "https://commons.wikimedia.org/wiki/File:Pterois_volitans_491271398.jpg"
     ]
+  },
+  {
+    "episode": 25,
+    "species": "Cerastes vipera",
+    "title": "Sahara Sand Viper: The Venomous Snake Hidden Beneath the Sand",
+    "duration_seconds": 82.667,
+    "mp4_bytes": 9065153,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-025",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-025/episode-25.mp4",
+    "poster": "episode-25.jpg",
+    "captions": "episode-25.vtt",
+    "credits": "credits-25.txt",
+    "sources": [
+      "https://www.denix.osd.mil/dodparc/denix-files/sites/36/2019/06/Dangerous-Snakes-of-Niger-Africa_Final_508.pdf#page=6",
+      "https://pubmed.ncbi.nlm.nih.gov/7330925/",
+      "https://pubmed.ncbi.nlm.nih.gov/10775758/",
+      "https://biomedicalsciences.unimelb.edu.au/__data/assets/pdf_file/0010/3216736/AFRO-Snakebite-Management-Guidelines-2010.pdf",
+      "https://commons.wikimedia.org/wiki/File:Cerastes_vipera.ogv",
+      "https://commons.wikimedia.org/wiki/File:Viperidae-_Cerastes_vipera_%28Sahara_Sand_Viper%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Viperidae-_Cerastes_vipera_%28Sahara_Sand_Viper%29_-_burried_in_sand_1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Cerastes_vipera_in_Western_Sahara.jpg",
+      "https://commons.wikimedia.org/wiki/File:Cerastes_vipera_in_Western_Sahara_2.jpg",
+      "https://commons.wikimedia.org/wiki/File:Cerastes_vipera_in_Israel.jpg",
+      "https://commons.wikimedia.org/wiki/File:Cerastes_vipera.jpg"
+    ]
   }
 ]
