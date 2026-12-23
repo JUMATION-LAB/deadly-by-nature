@@ -1469,5 +1469,24 @@
       "https://www.inaturalist.org/photos/76061638",
       "https://www.inaturalist.org/photos/470656434"
     ]
+  },
+  {
+    "episode": 59,
+    "species": "Azteca andreae",
+    "title": "Azteca Ant: Tiny Ants Kill Giant Prey",
+    "duration_seconds": 86.375,
+    "mp4_bytes": 9536110,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-059",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-059/episode-59.mp4",
+    "poster": "episode-59.jpg",
+    "captions": "episode-59.vtt",
+    "credits": "credits-59.txt",
+    "sources": [
+      "https://doi.org/10.1371/journal.pone.0011331",
+      "https://doi.org/10.1371/journal.pone.0011331.g001",
+      "https://doi.org/10.1371/journal.pone.0011331.g004",
+      "https://doi.org/10.1371/journal.pone.0011331.s001"
+    ]
   }
 ]
