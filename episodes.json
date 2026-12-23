@@ -1443,5 +1443,31 @@
       "https://www.inaturalist.org/photos/15216518",
       "https://www.inaturalist.org/photos/15216525"
     ]
+  },
+  {
+    "episode": 58,
+    "species": "Deinopis spinosa",
+    "title": "Ogre-Faced Spider: The Spider That Throws Nets",
+    "duration_seconds": 81.667,
+    "mp4_bytes": 5183963,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-058",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-058/episode-58.mp4",
+    "poster": "episode-58.jpg",
+    "captions": "episode-58.vtt",
+    "credits": "credits-58.txt",
+    "sources": [
+      "https://ask.ifas.ufl.edu/publication/IN1356",
+      "https://pubmed.ncbi.nlm.nih.gov/33125863/",
+      "https://digitalcommons.unl.edu/bioscihebets/98/",
+      "https://www.inaturalist.org/photos/563721575",
+      "https://www.inaturalist.org/photos/563721591",
+      "https://www.inaturalist.org/photos/168184484",
+      "https://www.inaturalist.org/photos/541596836",
+      "https://www.inaturalist.org/photos/388046845",
+      "https://www.inaturalist.org/photos/76062944",
+      "https://www.inaturalist.org/photos/76061638",
+      "https://www.inaturalist.org/photos/470656434"
+    ]
   }
 ]
