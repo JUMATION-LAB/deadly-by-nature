@@ -1122,5 +1122,29 @@
       "https://www.inaturalist.org/photos/103224648",
       "https://www.inaturalist.org/photos/558395642"
     ]
+  },
+  {
+    "episode": 46,
+    "species": "Chlorobalius leucoviridis",
+    "title": "Predatory Katydid: It Fakes a Love Song",
+    "duration_seconds": 88.833,
+    "mp4_bytes": 18198983,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-046",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-046/episode-46.mp4",
+    "poster": "episode-46.jpg",
+    "captions": "episode-46.vtt",
+    "credits": "credits-46.txt",
+    "sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004185",
+      "https://www.inaturalist.org/photos/369084099",
+      "https://www.inaturalist.org/photos/369084210",
+      "https://www.inaturalist.org/photos/369084274",
+      "https://www.inaturalist.org/photos/369084302",
+      "https://www.inaturalist.org/photos/463234938",
+      "https://www.inaturalist.org/photos/468409929",
+      "https://doi.org/10.1371/journal.pone.0004185.s001",
+      "https://doi.org/10.1371/journal.pone.0004185.s002"
+    ]
   }
 ]
