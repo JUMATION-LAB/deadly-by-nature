@@ -1954,5 +1954,29 @@
       "https://www.inaturalist.org/photos/543931871",
       "https://www.inaturalist.org/photos/703234044"
     ]
+  },
+  {
+    "episode": 77,
+    "species": "Chironex fleckeri",
+    "title": "Australian Box Jellyfish: A Sting That Can Stop the Heart Within Minutes",
+    "duration_seconds": 94.792,
+    "mp4_bytes": 8582986,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-077",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-077/episode-77.mp4",
+    "poster": "episode-77.jpg",
+    "captions": "episode-77.vtt",
+    "credits": "credits-77.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/jellyfish/boxjellyfish/",
+      "https://health.nt.gov.au/media/pdf/phu/cdc-factsheets/box-jellyfish-nt-health-factsheet.pdf",
+      "https://www.anzcor.org/home/first-aid/guideline-9-4-5-first-aid-management-of-marine-envenomation",
+      "https://doi.org/10.1371/journal.pone.0241410",
+      "https://doi.org/10.1038/s41467-019-09681-1",
+      "https://doi.org/10.1371/journal.pone.0047866",
+      "https://doi.org/10.1038/s41467-019-09681-1",
+      "https://doi.org/10.1371/journal.pone.0047866.g001",
+      "https://doi.org/10.1371/journal.pone.0241410.s003"
+    ]
   }
 ]
