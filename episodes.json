@@ -1226,5 +1226,32 @@
       "https://www.inaturalist.org/photos/518694526",
       "https://www.inaturalist.org/photos/406179641"
     ]
+  },
+  {
+    "episode": 50,
+    "species": "Atrax robustus",
+    "title": "Sydney Funnel-Web: Deadly Fangs, Dangerous Venom",
+    "duration_seconds": 100.042,
+    "mp4_bytes": 10765035,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-050",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-050/episode-50.mp4",
+    "poster": "episode-50.jpg",
+    "captions": "episode-50.vtt",
+    "credits": "credits-50.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/spiders/sydney-funnel-web-spider/",
+      "https://australian.museum/about/organisation/media-centre/sydney-funnel-web-spider-reclassified/",
+      "https://pubmed.ncbi.nlm.nih.gov/32958636/",
+      "https://pubmed.ncbi.nlm.nih.gov/15850438/",
+      "https://www.inaturalist.org/photos/54337827",
+      "https://www.inaturalist.org/photos/54351859",
+      "https://www.inaturalist.org/photos/730150310",
+      "https://www.inaturalist.org/photos/29304725",
+      "https://www.inaturalist.org/photos/352111139",
+      "https://www.inaturalist.org/photos/352111149",
+      "https://www.inaturalist.org/photos/288035450",
+      "https://www.inaturalist.org/photos/132105370"
+    ]
   }
 ]
