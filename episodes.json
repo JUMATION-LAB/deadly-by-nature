@@ -1926,5 +1926,33 @@
       "https://www.inaturalist.org/photos/456931843",
       "https://doi.org/10.1371/journal.pone.0124871.s002"
     ]
+  },
+  {
+    "episode": 76,
+    "species": "Dendroaspis angusticeps",
+    "title": "Eastern Green Mamba: The Venomous Snake Hidden in the Trees",
+    "duration_seconds": 89.083,
+    "mp4_bytes": 7942911,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-076",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-076/episode-76.mp4",
+    "poster": "episode-76.jpg",
+    "captions": "episode-76.vtt",
+    "credits": "credits-76.txt",
+    "sources": [
+      "https://www.africansnakebiteinstitute.com/snake/african-snakes-eastern-green-mamba/",
+      "https://biodiversityadvisor.sanbi.org/search/detail/80965?index=zodatsa",
+      "https://www.sciencedirect.com/science/article/pii/S1874391916300264",
+      "https://www.africansnakebiteinstitute.com/articles/more-info-on-the-green-mamba/",
+      "https://www.pretoriazoo.org/animals/green-mamba/",
+      "https://www.inaturalist.org/photos/21326689",
+      "https://www.inaturalist.org/photos/21326699",
+      "https://www.inaturalist.org/photos/104240175",
+      "https://www.inaturalist.org/photos/763570178",
+      "https://www.inaturalist.org/photos/601537600",
+      "https://www.inaturalist.org/photos/206628879",
+      "https://www.inaturalist.org/photos/543931871",
+      "https://www.inaturalist.org/photos/703234044"
+    ]
   }
 ]
