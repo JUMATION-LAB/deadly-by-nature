@@ -2201,5 +2201,33 @@
       "https://www.inaturalist.org/photos/557402499",
       "https://www.inaturalist.org/photos/269410794"
     ]
+  },
+  {
+    "episode": 86,
+    "species": "Phyllobates terribilis",
+    "title": "Golden Poison Frog: A Tiny Frog With Potentially Deadly Skin Toxins",
+    "duration_seconds": 91.917,
+    "mp4_bytes": 10707703,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-086",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-086/episode-86.mp4",
+    "poster": "episode-86.jpg",
+    "captions": "episode-86.vtt",
+    "credits": "credits-86.txt",
+    "sources": [
+      "https://www.amnh.org/explore/news-blogs/golden-poison-frog-discovery",
+      "https://www.aquariumofpacific.org/onlinelearningcenter/species/golden_poison_dart_frog",
+      "https://pubmed.ncbi.nlm.nih.gov/6246586/",
+      "https://pubmed.ncbi.nlm.nih.gov/15527793/",
+      "https://nationalzoo.si.edu/animals/poison-frogs",
+      "https://www.inaturalist.org/photos/78164150",
+      "https://www.inaturalist.org/photos/334429834",
+      "https://www.inaturalist.org/photos/334429832",
+      "https://www.inaturalist.org/photos/695457851",
+      "https://www.inaturalist.org/photos/258980160",
+      "https://www.inaturalist.org/photos/449174318",
+      "https://www.inaturalist.org/photos/425253614",
+      "https://www.inaturalist.org/photos/420747611"
+    ]
   }
 ]
