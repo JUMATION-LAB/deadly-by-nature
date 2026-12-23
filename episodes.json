@@ -1539,5 +1539,33 @@
       "https://doi.org/10.1371/journal.pone.0239920.s001",
       "https://www.inaturalist.org/photos/14869030"
     ]
+  },
+  {
+    "episode": 62,
+    "species": "Physalia physalis",
+    "title": "Portuguese Man o\u2019 War: Beautiful, Deadly Tentacles",
+    "duration_seconds": 92.917,
+    "mp4_bytes": 7658662,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-062",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-062/episode-62.mp4",
+    "poster": "episode-62.jpg",
+    "captions": "episode-62.vtt",
+    "credits": "credits-62.txt",
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html",
+      "https://doi.org/10.1038/s41598-019-51842-1",
+      "https://pubmed.ncbi.nlm.nih.gov/2564268/",
+      "https://pubmed.ncbi.nlm.nih.gov/23904083/",
+      "https://www.marlin.ac.uk/species/detail/2093",
+      "https://www.inaturalist.org/photos/31588251",
+      "https://www.inaturalist.org/photos/183028065",
+      "https://www.inaturalist.org/photos/354744287",
+      "https://www.inaturalist.org/photos/526446309",
+      "https://www.inaturalist.org/photos/177029769",
+      "https://www.inaturalist.org/photos/544306293",
+      "https://www.inaturalist.org/photos/189793230",
+      "https://www.inaturalist.org/photos/154909386"
+    ]
   }
 ]
