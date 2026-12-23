@@ -2562,5 +2562,32 @@
       "https://www.inaturalist.org/photos/279418533",
       "https://www.inaturalist.org/photos/373302790"
     ]
+  },
+  {
+    "episode": 99,
+    "species": "Macrochelys temminckii",
+    "title": "Alligator Snapping Turtle: The Living Underwater Trap",
+    "duration_seconds": 85.833,
+    "mp4_bytes": 9561825,
+    "repository": "JUMATION-LAB/deadly-by-nature-media-002",
+    "tag": "episode-099",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature-media-002/releases/download/episode-099/episode-99.mp4",
+    "poster": "episode-99.jpg",
+    "captions": "episode-99.vtt",
+    "credits": "credits-99.txt",
+    "sources": [
+      "https://www.fws.gov/species/alligator-snapping-turtle-macrochelys-temminckii",
+      "https://nas.er.usgs.gov/queries/factsheet.aspx?speciesid=1227",
+      "https://www.nationalzoo.si.edu/animals/alligator-snapping-turtle",
+      "https://srelherp.uga.edu/turtles/alligator-snapping-turtle/",
+      "https://www.inaturalist.org/photos/306289521",
+      "https://www.inaturalist.org/photos/306290004",
+      "https://www.inaturalist.org/photos/247331799",
+      "https://www.inaturalist.org/photos/247331789",
+      "https://www.inaturalist.org/photos/12251788",
+      "https://www.inaturalist.org/photos/195773905",
+      "https://www.fws.gov/media/alligator-snapping-turtle-mouth-open",
+      "https://commons.wikimedia.org/wiki/File:Macrochelys_temminckii_baiting.webm"
+    ]
   }
 ]
