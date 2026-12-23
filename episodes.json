@@ -517,5 +517,32 @@
       "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_%2814326467056%29.jpg",
       "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_43550654.jpg"
     ]
+  },
+  {
+    "episode": 23,
+    "species": "Scolopendra heros",
+    "title": "Giant Redheaded Centipede: The Hunter With Venomous Legs",
+    "duration_seconds": 75.75,
+    "mp4_bytes": 12360303,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-023",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-023/episode-23.mp4",
+    "poster": "episode-23.jpg",
+    "captions": "episode-23.vtt",
+    "credits": "credits-23.txt",
+    "sources": [
+      "https://extensionentomology.tamu.edu/wp-content/uploads/2025/03/centipedes-and-millipedes.pdf",
+      "https://tpwmagazine.com/wildlife-conservation/giant-redheaded-centipede/",
+      "https://www.poison.org/articles/are-centipede-stings-harmful-191",
+      "https://journals.sagepub.com/doi/full/10.1016/j.wem.2016.11.003",
+      "https://commons.wikimedia.org/wiki/File:Scolopendra_heros_dorsal_view.jpg",
+      "https://commons.wikimedia.org/wiki/File:Scolopendra_heros.ogv",
+      "https://commons.wikimedia.org/wiki/File:Scolopendra_heros%2C_black_body_and_red_head_%2810530460306%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Scolopendra_Giant_Desert_centipede.jpg",
+      "https://commons.wikimedia.org/wiki/File:Giant_Redhead_Centipede_%28Scolopendridae%2C_Scolopendra_heros%29_%2830247704795%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Scolopendra_heros_269600452.jpg",
+      "https://commons.wikimedia.org/wiki/File:Scolopendra_heros_dorsal_view.jpg",
+      "https://commons.wikimedia.org/wiki/File:ScoloHerosUnderhead_LLCJones.jpg"
+    ]
   }
 ]
