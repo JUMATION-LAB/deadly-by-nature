@@ -2034,5 +2034,33 @@
       "https://www.inaturalist.org/photos/30649711",
       "https://doi.org/10.1371/journal.pone.0090198.g001"
     ]
+  },
+  {
+    "episode": 80,
+    "species": "Sphyraena barracuda",
+    "title": "Great Barracuda: Razor Teeth and a Hidden Poisoning Risk",
+    "duration_seconds": 90.333,
+    "mp4_bytes": 6863650,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-080",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-080/episode-80.mp4",
+    "poster": "episode-80.jpg",
+    "captions": "episode-80.vtt",
+    "credits": "credits-80.txt",
+    "sources": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/great-barracuda/",
+      "https://fishesofaustralia.net.au/Home/species/735",
+      "https://australian.museum/learn/animals/fishes/great-barracuda-sphyraena-barracuda/",
+      "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html",
+      "https://www.usgs.gov/media/images/great-barracuda-sphyraena-barracuda",
+      "https://www.inaturalist.org/photos/249214732",
+      "https://www.inaturalist.org/photos/151110522",
+      "https://www.inaturalist.org/photos/72347699",
+      "https://www.inaturalist.org/photos/305835829",
+      "https://www.inaturalist.org/photos/634158032",
+      "https://www.inaturalist.org/photos/113742165",
+      "https://www.inaturalist.org/photos/570328689",
+      "https://www.usgs.gov/media/images/great-barracuda-sphyraena-barracuda"
+    ]
   }
 ]
