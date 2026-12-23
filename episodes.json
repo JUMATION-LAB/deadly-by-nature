@@ -1415,5 +1415,33 @@
       "https://www.inaturalist.org/photos/173281024",
       "https://www.inaturalist.org/photos/173281033"
     ]
+  },
+  {
+    "episode": 57,
+    "species": "Thelotornis capensis",
+    "title": "Southern Vine Snake: A Deadly Twig, No Antivenom",
+    "duration_seconds": 88.958,
+    "mp4_bytes": 6300600,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-057",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-057/episode-57.mp4",
+    "poster": "episode-57.jpg",
+    "captions": "episode-57.vtt",
+    "credits": "credits-57.txt",
+    "sources": [
+      "https://www.africansnakebiteinstitute.com/snake/southern-vine-snake/",
+      "https://www.africansnakebiteinstitute.com/articles/vine-snakes-of-africa-2/",
+      "https://pubmed.ncbi.nlm.nih.gov/7444704/",
+      "https://kma.co.ke/Documents/Snakebite%20Envenoming%20in%20Kenya.pdf",
+      "https://www.inaturalist.org/photos/27347517",
+      "https://www.inaturalist.org/photos/27347616",
+      "https://www.inaturalist.org/photos/27347619",
+      "https://www.inaturalist.org/photos/15216613",
+      "https://www.inaturalist.org/photos/15216609",
+      "https://www.inaturalist.org/photos/76522071",
+      "https://www.inaturalist.org/photos/342161896",
+      "https://www.inaturalist.org/photos/15216518",
+      "https://www.inaturalist.org/photos/15216525"
+    ]
   }
 ]
