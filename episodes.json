@@ -934,5 +934,33 @@
       "https://www.inaturalist.org/photos/47464",
       "https://www.inaturalist.org/photos/47465"
     ]
+  },
+  {
+    "episode": 39,
+    "species": "Conus textile",
+    "title": "Textile Cone: Do Not Pick Up This Beautiful Shell",
+    "duration_seconds": 88.458,
+    "mp4_bytes": 9141250,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-039",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-039/episode-39.mp4",
+    "poster": "episode-39.jpg",
+    "captions": "episode-39.vtt",
+    "credits": "credits-39.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/molluscs/cone-shells-conus/",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0098991",
+      "https://www.mdpi.com/2072-6651/11/1/10",
+      "https://pubmed.ncbi.nlm.nih.gov/27285461/",
+      "https://www.inaturalist.org/photos/343608007",
+      "https://www.inaturalist.org/photos/474273435",
+      "https://www.inaturalist.org/photos/448355137",
+      "https://www.inaturalist.org/photos/67160139",
+      "https://www.inaturalist.org/photos/211388794",
+      "https://www.inaturalist.org/photos/334612960",
+      "https://www.inaturalist.org/photos/529025770",
+      "https://www.inaturalist.org/photos/411201684",
+      "https://doi.org/10.1371/journal.pone.0098991.s003"
+    ]
   }
 ]
