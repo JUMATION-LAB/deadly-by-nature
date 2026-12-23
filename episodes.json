@@ -962,5 +962,32 @@
       "https://www.inaturalist.org/photos/411201684",
       "https://doi.org/10.1371/journal.pone.0098991.s003"
     ]
+  },
+  {
+    "episode": 40,
+    "species": "Acanthophis antarcticus",
+    "title": "Death Adder: The Venomous Snake Hidden in the Leaves",
+    "duration_seconds": 89.167,
+    "mp4_bytes": 11414323,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-040",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-040/episode-40.mp4",
+    "poster": "episode-40.jpg",
+    "captions": "episode-40.vtt",
+    "credits": "credits-40.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/reptiles/common-death-adder/",
+      "https://perthzoo.wa.gov.au/animal/death-adder",
+      "https://biomedicalsciences.unimelb.edu.au/departments/department-of-biochemistry-and-pharmacology/engage/avru/discover/snakes/death-adders",
+      "https://pubmed.ncbi.nlm.nih.gov/23029595/",
+      "https://www.inaturalist.org/photos/240209774",
+      "https://www.inaturalist.org/photos/452184272",
+      "https://www.inaturalist.org/photos/465481945",
+      "https://www.inaturalist.org/photos/114523840",
+      "https://www.inaturalist.org/photos/761902029",
+      "https://www.inaturalist.org/photos/612915372",
+      "https://www.inaturalist.org/photos/587513602",
+      "https://www.inaturalist.org/photos/762209308"
+    ]
   }
 ]
