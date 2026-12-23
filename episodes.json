@@ -1978,5 +1978,33 @@
       "https://doi.org/10.1371/journal.pone.0047866.g001",
       "https://doi.org/10.1371/journal.pone.0241410.s003"
     ]
+  },
+  {
+    "episode": 78,
+    "species": "Oxyuranus scutellatus",
+    "title": "Coastal Taipan: Venom That Paralyzes and Disrupts Blood Clotting",
+    "duration_seconds": 93.333,
+    "mp4_bytes": 9732879,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-078",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-078/episode-78.mp4",
+    "poster": "episode-78.jpg",
+    "captions": "episode-78.vtt",
+    "credits": "credits-78.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/reptiles/coastal-taipan/",
+      "https://pubmed.ncbi.nlm.nih.gov/7611559/",
+      "https://pubmed.ncbi.nlm.nih.gov/7540879/",
+      "https://pubmed.ncbi.nlm.nih.gov/27903075/",
+      "https://biomedicalsciences.unimelb.edu.au/departments/department-of-biochemistry-and-pharmacology/engage/avru/discover/snakes/taipansoxyuranus-sp.",
+      "https://www.inaturalist.org/photos/633202983",
+      "https://www.inaturalist.org/photos/633202984",
+      "https://www.inaturalist.org/photos/633202985",
+      "https://www.inaturalist.org/photos/244026573",
+      "https://www.inaturalist.org/photos/244026581",
+      "https://www.inaturalist.org/photos/187467409",
+      "https://www.inaturalist.org/photos/457026243",
+      "https://www.inaturalist.org/photos/455786066"
+    ]
   }
 ]
