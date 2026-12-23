@@ -1789,5 +1789,32 @@
       "https://www.inaturalist.org/photos/448073825",
       "https://www.inaturalist.org/photos/55554867"
     ]
+  },
+  {
+    "episode": 71,
+    "species": "Loxosceles reclusa",
+    "title": "Brown Recluse: The Spider That Can Destroy Red Blood Cells",
+    "duration_seconds": 93.958,
+    "mp4_bytes": 9695754,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-071",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-071/episode-71.mp4",
+    "poster": "episode-71.jpg",
+    "captions": "episode-71.vtt",
+    "credits": "credits-71.txt",
+    "sources": [
+      "https://ipm.ucanr.edu/home-and-landscape/brown-recluse-and-other-recluse-spiders/",
+      "https://pubmed.ncbi.nlm.nih.gov/28422977/",
+      "https://pubmed.ncbi.nlm.nih.gov/15663070/",
+      "https://academic.oup.com/ckj/article/6/6/609/389095",
+      "https://www.inaturalist.org/photos/212774699",
+      "https://www.inaturalist.org/photos/10745190",
+      "https://www.inaturalist.org/photos/10745191",
+      "https://www.inaturalist.org/photos/351227063",
+      "https://www.inaturalist.org/photos/180428299",
+      "https://www.inaturalist.org/photos/705868078",
+      "https://www.inaturalist.org/photos/506381864",
+      "https://www.inaturalist.org/photos/718866603"
+    ]
   }
 ]
