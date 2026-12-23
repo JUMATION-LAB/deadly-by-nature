@@ -112,5 +112,31 @@
       "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Vipera_berus.jpg",
       "https://commons.wikimedia.org/wiki/File:Adder_%28Vipera_berus%29.jpg"
     ]
+  },
+  {
+    "episode": 7,
+    "species": "Hippopotamus amphibius",
+    "title": "Hippopotamus: The River Giant With Crushing Jaws",
+    "duration_seconds": 81.583,
+    "mp4_bytes": 14453575,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-007",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-007/episode-07.mp4",
+    "poster": "episode-07.jpg",
+    "captions": "episode-07.vtt",
+    "credits": "credits-07.txt",
+    "sources": [
+      "https://animals.sandiegozoo.org/animals/hippo",
+      "https://www.awf.org/wildlife-conservation/hippopotamus",
+      "https://pubmed.ncbi.nlm.nih.gov/32793365/",
+      "https://commons.wikimedia.org/wiki/File:Hipoppotamus_relaxing_in_the_Nile_River.webm",
+      "https://commons.wikimedia.org/wiki/File:Mouth_of_a_hippopotamus_%28Hippopotamus_amphibius%29.webm",
+      "https://commons.wikimedia.org/wiki/File:Hippo.ogv",
+      "https://commons.wikimedia.org/wiki/File:Hippo_yawn.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ugandan_hippo.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hippopotamus_%2827996629982%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hippopotamus_Feeding_at_Murchison_Falls_National_Park01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hippos_%28Hippopotamus_amphibius%29_leaving_the_water_%2818162136521%29.jpg"
+    ]
   }
 ]
