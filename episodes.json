@@ -989,5 +989,30 @@
       "https://www.inaturalist.org/photos/587513602",
       "https://www.inaturalist.org/photos/762209308"
     ]
+  },
+  {
+    "episode": 41,
+    "species": "Sicarius ornatus",
+    "title": "Six-Eyed Sand Spider: It Hides Under the Sand",
+    "duration_seconds": 95.042,
+    "mp4_bytes": 9735886,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-041",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-041/episode-41.mp4",
+    "poster": "episode-41.jpg",
+    "captions": "episode-41.vtt",
+    "credits": "credits-41.txt",
+    "sources": [
+      "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0002394",
+      "https://pubmed.ncbi.nlm.nih.gov/24614934/",
+      "https://www.inaturalist.org/photos/575618043",
+      "https://www.inaturalist.org/photos/575618007",
+      "https://www.inaturalist.org/photos/575618032",
+      "https://www.inaturalist.org/photos/572525663",
+      "https://www.inaturalist.org/photos/486395628",
+      "https://www.inaturalist.org/photos/486395976",
+      "https://www.inaturalist.org/photos/486395995",
+      "https://doi.org/10.1371/journal.pntd.0002394.g001"
+    ]
   }
 ]
