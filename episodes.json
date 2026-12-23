@@ -161,5 +161,30 @@
       "https://commons.wikimedia.org/wiki/File:Great_White_Shark_%28Carcharodon_carcharias%29_%2832096717593%29.jpg",
       "https://commons.wikimedia.org/wiki/File:Iziko_Jaws_of_Great_White_Shark.JPG"
     ]
+  },
+  {
+    "episode": 9,
+    "species": "Vespa mandarinia",
+    "title": "Northern Giant Hornet: Stings That Can Kill",
+    "duration_seconds": 86.917,
+    "mp4_bytes": 13955361,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-009",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-009/episode-09.mp4",
+    "poster": "episode-09.jpg",
+    "captions": "episode-09.vtt",
+    "credits": "credits-09.txt",
+    "sources": [
+      "https://www.aphis.usda.gov/plantsplant-healthplant-pests-and-diseases/northern-giant-hornet",
+      "https://agr.wa.gov/departments/insects-pests-and-weeds/insects/hornets/human-health",
+      "https://www.jstage.jst.go.jp/article/dermatol/130/9/130_2069/_article/-char/en",
+      "https://commons.wikimedia.org/wiki/File:Japanese_giant_hornet.webm",
+      "https://commons.wikimedia.org/wiki/File:Black-tailed_hornet_%28Vespa_ducalis_pulchra%29.webm",
+      "https://commons.wikimedia.org/wiki/File:Murder_hornet_2%2C_face_2020-10-01-18.55.04_ZS_PMax_UDR_%2850409447306%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Asian_giant_hornet%EF%BC%88Vespa_mandarinia%EF%BC%89%E3%82%AA%E3%82%AA%E3%82%B9%E3%82%BA%E3%83%A1%E3%83%90%E3%83%81.jpg",
+      "https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_japonica.JPG",
+      "https://commons.wikimedia.org/wiki/File:Vespa_mandarinia_japonica.jpg",
+      "https://commons.wikimedia.org/wiki/File:Asian_giant_hornet_%28Vespa_mandarinia%29.png"
+    ]
   }
 ]
