@@ -1332,5 +1332,31 @@
       "https://www.inaturalist.org/photos/242168070",
       "https://www.inaturalist.org/photos/154125070"
     ]
+  },
+  {
+    "episode": 54,
+    "species": "Toxotes jaculatrix",
+    "title": "Banded Archerfish: This Fish Shoots Prey",
+    "duration_seconds": 85.042,
+    "mp4_bytes": 7632057,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-054",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-054/episode-54.mp4",
+    "poster": "episode-54.jpg",
+    "captions": "episode-54.vtt",
+    "credits": "credits-54.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/fishes/banded-archerfish-toxotes-jaculatrix/",
+      "https://doi.org/10.1371/journal.pone.0047867",
+      "https://mangrove.nus.edu.sg/guidebooks/text/2105.htm",
+      "https://www.aquariumofpacific.org/onlinelearningcenter/species/banded_archerfish",
+      "https://www.inaturalist.org/photos/376731436",
+      "https://www.inaturalist.org/photos/376731428",
+      "https://www.inaturalist.org/photos/376731444",
+      "https://www.inaturalist.org/photos/580492570",
+      "https://www.inaturalist.org/photos/418232593",
+      "https://www.inaturalist.org/photos/612390328",
+      "https://doi.org/10.1371/journal.pone.0047867.s001"
+    ]
   }
 ]
