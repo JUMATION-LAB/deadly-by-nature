@@ -2145,5 +2145,33 @@
       "https://www.inaturalist.org/photos/520510084",
       "https://www.inaturalist.org/photos/332689174"
     ]
+  },
+  {
+    "episode": 84,
+    "species": "Bothrops asper",
+    "title": "Fer-de-Lance: The Hidden Pit Viper With Tissue-Damaging Venom",
+    "duration_seconds": 92.833,
+    "mp4_bytes": 9627120,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-084",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-084/episode-84.mp4",
+    "poster": "episode-84.jpg",
+    "captions": "episode-84.vtt",
+    "credits": "credits-84.txt",
+    "sources": [
+      "https://icp.ucr.ac.cr/es/informacion-y-materiales/serpientes-venenosas-de-costa-rica/bothrops-asper",
+      "https://pubmed.ncbi.nlm.nih.gov/19563822/",
+      "https://doi.org/10.1186/1678-9199-20-7",
+      "https://serpientes.ins.gov.co/en/Paginas/files/Bothrops-asper.aspx",
+      "https://kerwa.ucr.ac.cr/server/api/core/bitstreams/4ec4214e-776b-42de-8db0-b9164c726374/content",
+      "https://www.inaturalist.org/photos/167738223",
+      "https://www.inaturalist.org/photos/600300091",
+      "https://www.inaturalist.org/photos/53430",
+      "https://www.inaturalist.org/photos/32796662",
+      "https://www.inaturalist.org/photos/358642740",
+      "https://www.inaturalist.org/photos/714713661",
+      "https://www.inaturalist.org/photos/126462309",
+      "https://www.inaturalist.org/photos/7005273"
+    ]
   }
 ]
