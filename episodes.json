@@ -1,0 +1,67 @@
+[
+  {
+    "episode": 1,
+    "species": "Hapalochlaena sp.",
+    "title": "This Tiny Octopus Can Stop You Breathing",
+    "duration_seconds": 46.125,
+    "mp4_bytes": 5329247,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episodes-001-003",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episodes-001-003/episode-01.mp4",
+    "poster": "episode-01.jpg",
+    "captions": "episode-01.vtt",
+    "credits": "Catalog source credits",
+    "sources": []
+  },
+  {
+    "episode": 2,
+    "species": "Crocodylus niloticus",
+    "title": "Nile Crocodile: Hidden Danger Beneath the Water",
+    "duration_seconds": 84.458,
+    "mp4_bytes": 16334733,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episodes-001-003",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episodes-001-003/episode-02.mp4",
+    "poster": "episode-02.jpg",
+    "captions": "episode-02.vtt",
+    "credits": "credits-02.txt",
+    "sources": []
+  },
+  {
+    "episode": 3,
+    "species": "Varanus komodoensis",
+    "title": "Komodo Dragon: The Venomous Giant",
+    "duration_seconds": 79.917,
+    "mp4_bytes": 20658864,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episodes-001-003",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episodes-001-003/episode-03.mp4",
+    "poster": "episode-03.jpg",
+    "captions": "episode-03.vtt",
+    "credits": "credits-03.txt",
+    "sources": []
+  },
+  {
+    "episode": 4,
+    "species": "Bitis arietans",
+    "title": "Puff Adder: One Bite Can Kill",
+    "duration_seconds": 77.75,
+    "mp4_bytes": 15735749,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-004",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-004/episode-04.mp4",
+    "poster": "episode-04.jpg",
+    "captions": "episode-04.vtt",
+    "credits": "credits-04.txt",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Puff_adder_puffing.ogv",
+      "https://commons.wikimedia.org/wiki/File:Bitis_arietans_locomotion.gif",
+      "https://commons.wikimedia.org/wiki/File:Pofadder.JPG",
+      "https://commons.wikimedia.org/wiki/File:Bitis_arietans_148915584.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bitis_arietans_95756225.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bitis_arietans_arietans_138961636.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bitis_arietans_arietans_121790197.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bitis_arietans_175369283.jpg"
+    ]
+  }
+]
