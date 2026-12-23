@@ -1014,5 +1014,29 @@
       "https://www.inaturalist.org/photos/486395995",
       "https://doi.org/10.1371/journal.pntd.0002394.g001"
     ]
+  },
+  {
+    "episode": 42,
+    "species": "Myrmeleon carolinus",
+    "title": "Carolina Antlion: The Trap Under the Sand",
+    "duration_seconds": 92.625,
+    "mp4_bytes": 9162620,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-042",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-042/episode-42.mp4",
+    "poster": "episode-42.jpg",
+    "captions": "episode-42.vtt",
+    "credits": "credits-42.txt",
+    "sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0124871",
+      "https://ask.ifas.ufl.edu/publication/in760",
+      "https://texasinsects.tamu.edu/neuroptera/antlion/",
+      "https://www.inaturalist.org/photos/119904035",
+      "https://www.inaturalist.org/photos/336484871",
+      "https://www.inaturalist.org/photos/583106117",
+      "https://www.inaturalist.org/photos/583106071",
+      "https://www.inaturalist.org/photos/583106089",
+      "https://doi.org/10.1371/journal.pone.0124871.s002"
+    ]
   }
 ]
