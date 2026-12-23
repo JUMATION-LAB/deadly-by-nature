@@ -621,5 +621,33 @@
       "https://commons.wikimedia.org/wiki/File:Belostoma_patruele.jpg",
       "https://commons.wikimedia.org/wiki/File:Lethocerus_patruelis_2.JPG"
     ]
+  },
+  {
+    "episode": 27,
+    "species": "Heloderma suspectum",
+    "title": "Gila Monster: The Lizard With a Venomous Bite",
+    "duration_seconds": 87.375,
+    "mp4_bytes": 11825141,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-027",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-027/episode-27.mp4",
+    "poster": "episode-27.jpg",
+    "captions": "episode-27.vtt",
+    "credits": "credits-27.txt",
+    "sources": [
+      "https://www.nationalzoo.si.edu/animals/gila-monster",
+      "https://www.desertmuseum.org/books/nhsd_gila.php",
+      "https://www.usgs.gov/media/videos/gila-monster",
+      "https://pubmed.ncbi.nlm.nih.gov/25511795/",
+      "https://pubmed.ncbi.nlm.nih.gov/33263449/",
+      "https://pubmed.ncbi.nlm.nih.gov/42101458/",
+      "https://commons.wikimedia.org/wiki/File:Gila_Monster.webm",
+      "https://commons.wikimedia.org/wiki/File:Gila_monster_%28Heloderma_suspectum%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Heloderma_suspectum_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Heloderma_suspectum_%27suspectum%27.jpg",
+      "https://commons.wikimedia.org/wiki/File:Monstruo_de_Gila_%28Heloderma_suspectum%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Gila.monster.arp.jpg",
+      "https://commons.wikimedia.org/wiki/File:Heloderma_suspectum_-Arizona-Sonora_Desert_Museum-8f.jpg"
+    ]
   }
 ]
