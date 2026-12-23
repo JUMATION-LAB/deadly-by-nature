@@ -2534,5 +2534,33 @@
       "https://www.inaturalist.org/photos/469686420",
       "https://www.inaturalist.org/photos/469686419"
     ]
+  },
+  {
+    "episode": 98,
+    "species": "Androctonus australis",
+    "title": "Fat-Tailed Scorpion: The Sting That Can Damage the Heart",
+    "duration_seconds": 98.292,
+    "mp4_bytes": 7823748,
+    "repository": "JUMATION-LAB/deadly-by-nature-media-002",
+    "tag": "episode-098",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature-media-002/releases/download/episode-098/episode-98.mp4",
+    "poster": "episode-98.jpg",
+    "captions": "episode-98.vtt",
+    "credits": "credits-98.txt",
+    "sources": [
+      "https://www.ntnu.no/ub/scorpion-files/a_australis_med.php",
+      "https://pubmed.ncbi.nlm.nih.gov/7656616/",
+      "https://pubmed.ncbi.nlm.nih.gov/8522665/",
+      "https://journals.sagepub.com/doi/10.1016/j.wem.2017.09.011",
+      "https://lemag.ird.fr/en/snakes-scorpions-and-envenomation-tropical-health-challenge",
+      "https://www.inaturalist.org/photos/123635966",
+      "https://www.inaturalist.org/photos/375355603",
+      "https://www.inaturalist.org/photos/396042148",
+      "https://www.inaturalist.org/photos/402905360",
+      "https://www.inaturalist.org/photos/540900693",
+      "https://www.inaturalist.org/photos/540900741",
+      "https://www.inaturalist.org/photos/279418533",
+      "https://www.inaturalist.org/photos/373302790"
+    ]
   }
 ]
