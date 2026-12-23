@@ -544,5 +544,33 @@
       "https://commons.wikimedia.org/wiki/File:Scolopendra_heros_dorsal_view.jpg",
       "https://commons.wikimedia.org/wiki/File:ScoloHerosUnderhead_LLCJones.jpg"
     ]
+  },
+  {
+    "episode": 24,
+    "species": "Pterois volitans",
+    "title": "Red Lionfish: Beautiful Fins, Venomous Spines",
+    "duration_seconds": 87.0,
+    "mp4_bytes": 15196225,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-024",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-024/episode-24.mp4",
+    "poster": "episode-24.jpg",
+    "captions": "episode-24.vtt",
+    "credits": "credits-24.txt",
+    "sources": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/red-lionfish/",
+      "https://www.floridamuseum.ufl.edu/100-years/object/pacific-red-lionfish/",
+      "https://oceanservice.noaa.gov/facts/turkeyfish.html",
+      "https://media.fisheries.noaa.gov/dam-migration/lionfish_factsheet.pdf",
+      "https://www.poison.org/articles/how-to-treat-a-lionfish-sting-202",
+      "https://commons.wikimedia.org/wiki/File:Red_lionfish_%28Pterois_volitans%29_-_Gijon_Aquarium_-_2015-02-07.webm",
+      "https://commons.wikimedia.org/wiki/File:Pterois_volitans.ogv",
+      "https://commons.wikimedia.org/wiki/File:Red_Lionfish_Pterois_volitans_Face_1527px.jpg",
+      "https://commons.wikimedia.org/wiki/File:Pterois_volitans_%28Lionfish%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Lionfish_%28Pterois_volitans%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Pterois_volitans_-_red_lionfish.jpg",
+      "https://commons.wikimedia.org/wiki/File:Pterois_volitans_%28Lionfish_-_Caribbean_invasive%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Pterois_volitans_491271398.jpg"
+    ]
   }
 ]
