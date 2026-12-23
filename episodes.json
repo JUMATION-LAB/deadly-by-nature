@@ -2396,5 +2396,33 @@
       "https://www.inaturalist.org/photos/703326025",
       "https://www.inaturalist.org/photos/709025474"
     ]
+  },
+  {
+    "episode": 93,
+    "species": "Crotalus tigris",
+    "title": "Tiger Rattlesnake: Tiny Head, Powerful Venom",
+    "duration_seconds": 97.958,
+    "mp4_bytes": 13040899,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-093",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-093/episode-93.mp4",
+    "poster": "episode-93.jpg",
+    "captions": "episode-93.vtt",
+    "credits": "credits-93.txt",
+    "sources": [
+      "https://www.nps.gov/sagu/learn/nature/snakes.htm",
+      "https://www.desertmuseum.org/books/nhsd_rattlesnakes3.php/nhsd_rattlesnakes2.php",
+      "https://pubmed.ncbi.nlm.nih.gov/2128566/",
+      "https://pubmed.ncbi.nlm.nih.gov/36690088/",
+      "https://www.tucsonherpsociety.info/amphibians-reptiles/snakes/tiger-rattlesnake/",
+      "https://www.inaturalist.org/photos/440228970",
+      "https://www.inaturalist.org/photos/440230345",
+      "https://www.inaturalist.org/photos/355905316",
+      "https://www.inaturalist.org/photos/382568828",
+      "https://www.inaturalist.org/photos/375883622",
+      "https://www.inaturalist.org/photos/419615828",
+      "https://www.inaturalist.org/photos/443191770",
+      "https://www.inaturalist.org/photos/550843269"
+    ]
   }
 ]
