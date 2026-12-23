@@ -883,5 +883,29 @@
       "https://doi.org/10.1371/journal.pone.0010953.s001",
       "https://doi.org/10.1371/journal.pone.0010953.s002"
     ]
+  },
+  {
+    "episode": 37,
+    "species": "Strumigenys elongata",
+    "title": "Trap-Jaw Ant: Jaws Too Fast to See",
+    "duration_seconds": 86.5,
+    "mp4_bytes": 6848369,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-037",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-037/episode-37.mp4",
+    "poster": "episode-37.jpg",
+    "captions": "episode-37.vtt",
+    "credits": "credits-37.txt",
+    "sources": [
+      "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001031",
+      "https://www.antweb.org/description.do?genus=strumigenys&rank=species&species=elongata&subfamily=myrmicinae&subregionName=Caribbean",
+      "https://www.inaturalist.org/photos/384010923",
+      "https://www.inaturalist.org/photos/384010958",
+      "https://www.inaturalist.org/photos/454577957",
+      "https://www.inaturalist.org/photos/367409428",
+      "https://www.inaturalist.org/photos/367409024",
+      "https://doi.org/10.1371/journal.pbio.3001031.s001",
+      "https://doi.org/10.1371/journal.pbio.3001031.s002"
+    ]
   }
 ]
