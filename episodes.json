@@ -2090,5 +2090,33 @@
       "https://www.inaturalist.org/photos/345213251",
       "https://www.inaturalist.org/photos/641861038"
     ]
+  },
+  {
+    "episode": 82,
+    "species": "Pepsis grossa",
+    "title": "Tarantula Hawk: The Wasp That Paralyzes Giant Spiders",
+    "duration_seconds": 90.583,
+    "mp4_bytes": 7783719,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-082",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-082/episode-82.mp4",
+    "poster": "episode-82.jpg",
+    "captions": "episode-82.vtt",
+    "credits": "credits-82.txt",
+    "sources": [
+      "https://zenodo.org/records/4344903",
+      "https://nhmu.utah.edu/articles/dracula-wasps",
+      "https://desertmuseum.org/kids/facts/index.php?animal=Pepsis+Wasp&print=y",
+      "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/Tarantulas.pdf",
+      "https://www.nps.gov/grca/learn/nature/tarantula-hawk.htm",
+      "https://www.inaturalist.org/photos/149526782",
+      "https://www.inaturalist.org/photos/449828092",
+      "https://www.inaturalist.org/photos/467178359",
+      "https://www.inaturalist.org/photos/404088761",
+      "https://www.inaturalist.org/photos/21731577",
+      "https://www.inaturalist.org/photos/21731570",
+      "https://www.inaturalist.org/photos/28642159",
+      "https://www.inaturalist.org/photos/439902851"
+    ]
   }
 ]
