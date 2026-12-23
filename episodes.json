@@ -1146,5 +1146,33 @@
       "https://doi.org/10.1371/journal.pone.0004185.s001",
       "https://doi.org/10.1371/journal.pone.0004185.s002"
     ]
+  },
+  {
+    "episode": 47,
+    "species": "Lachesis muta",
+    "title": "Bushmaster: The Giant Viper With a Deadly Bite",
+    "duration_seconds": 95.5,
+    "mp4_bytes": 8904249,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-047",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-047/episode-47.mp4",
+    "poster": "episode-47.jpg",
+    "captions": "episode-47.vtt",
+    "credits": "credits-47.txt",
+    "sources": [
+      "https://serpientes.ins.gov.co/en/Paginas/files/Lachesis-muta.aspx",
+      "https://lazoo.org/explore-your-zoo/our-animals/reptiles/south-american-bushmaster/",
+      "https://pubmed.ncbi.nlm.nih.gov/9133709/",
+      "https://pubmed.ncbi.nlm.nih.gov/37178796/",
+      "https://www.inaturalist.org/photos/434107226",
+      "https://www.inaturalist.org/photos/250740871",
+      "https://www.inaturalist.org/photos/455893569",
+      "https://www.inaturalist.org/photos/323583748",
+      "https://www.inaturalist.org/photos/154622210",
+      "https://www.inaturalist.org/photos/599647764",
+      "https://www.inaturalist.org/photos/107508686",
+      "https://www.inaturalist.org/photos/107508666",
+      "https://www.inaturalist.org/photos/123510285"
+    ]
   }
 ]
