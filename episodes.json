@@ -1065,5 +1065,33 @@
       "https://www.inaturalist.org/photos/726318119",
       "https://www.inaturalist.org/photos/726318371"
     ]
+  },
+  {
+    "episode": 44,
+    "species": "Synanceia verrucosa",
+    "title": "Reef Stonefish: Do Not Step on This Rock",
+    "duration_seconds": 89.25,
+    "mp4_bytes": 9848097,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-044",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-044/episode-44.mp4",
+    "poster": "episode-44.jpg",
+    "captions": "episode-44.vtt",
+    "credits": "credits-44.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/fishes/reef-stonefish-synanceia-verrucosa-bloch-schneider-1801/",
+      "https://www.nhmrc.gov.au/sites/default/files/images/guidelines-for-managing-risks-in-recreational-water.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/32473254/",
+      "https://pubmed.ncbi.nlm.nih.gov/38060371/",
+      "https://www.inaturalist.org/photos/253038641",
+      "https://www.inaturalist.org/photos/615198234",
+      "https://www.inaturalist.org/photos/57913213",
+      "https://www.inaturalist.org/photos/45897795",
+      "https://www.inaturalist.org/photos/362585671",
+      "https://www.inaturalist.org/photos/59052322",
+      "https://www.inaturalist.org/photos/59052325",
+      "https://www.inaturalist.org/photos/481742056",
+      "https://www.inaturalist.org/photos/127651323"
+    ]
   }
 ]
