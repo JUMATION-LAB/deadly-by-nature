@@ -755,5 +755,29 @@
       "https://commons.wikimedia.org/wiki/File:Wheel_Bug_Nymph._Arilus_cristatus_%2824726140548%29.jpg",
       "https://commons.wikimedia.org/wiki/File:Wheel_Bug_%28Arilus_cristatus%29_%2822655158366%29.jpg"
     ]
+  },
+  {
+    "episode": 32,
+    "species": "Python bivittatus",
+    "title": "Burmese Python: The Giant Constrictor That Needs No Venom",
+    "duration_seconds": 93.583,
+    "mp4_bytes": 10815467,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-032",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-032/episode-32.mp4",
+    "poster": "episode-32.jpg",
+    "captions": "episode-32.vtt",
+    "credits": "credits-32.txt",
+    "sources": [
+      "https://nationalzoo.si.edu/animals/burmese-python",
+      "https://www.nps.gov/ever/learn/nature/burmese-python.htm",
+      "https://www.nps.gov/bicy/learn/nature/reptiles.htm",
+      "https://pubmed.ncbi.nlm.nih.gov/26202779/",
+      "https://commons.wikimedia.org/wiki/File:Burmesepython-tobudobutsuen-2012.ogv",
+      "https://commons.wikimedia.org/wiki/File:A_Burmese_python_stretched_out_in_the_grass_in_the_Everglades._01.jpg",
+      "https://commons.wikimedia.org/wiki/File:A_Burmese_python_coiled_in_the_grass_in_the_Everglades.jpg",
+      "https://commons.wikimedia.org/wiki/File:Gator_and_Python.jpg",
+      "https://commons.wikimedia.org/wiki/File:Burmese_Python_%2811%29%2C_NPSPhoto%2C_R._Cammauf_%289101583718%29.jpg"
+    ]
   }
 ]
