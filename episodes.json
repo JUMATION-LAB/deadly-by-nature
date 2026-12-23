@@ -2424,5 +2424,33 @@
       "https://www.inaturalist.org/photos/443191770",
       "https://www.inaturalist.org/photos/550843269"
     ]
+  },
+  {
+    "episode": 94,
+    "species": "Missulena bradleyi",
+    "title": "Mouse Spider: The Huge Fangs Hiding Underground",
+    "duration_seconds": 96.458,
+    "mp4_bytes": 9042160,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-094",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-094/episode-94.mp4",
+    "poster": "episode-94.jpg",
+    "captions": "episode-94.vtt",
+    "credits": "credits-94.txt",
+    "sources": [
+      "https://collections.museumsvictoria.com.au/species/8812",
+      "https://australian.museum/learn/animals/spiders/mouse-spiders/",
+      "https://pubmed.ncbi.nlm.nih.gov/10952670/",
+      "https://www.mja.com.au/journal/2004/180/5/mouse-spider-bites-missulena-spp-and-their-medical-importance",
+      "https://pubmed.ncbi.nlm.nih.gov/18346773/",
+      "https://www.inaturalist.org/photos/119622116",
+      "https://www.inaturalist.org/photos/119622157",
+      "https://www.inaturalist.org/photos/309551875",
+      "https://www.inaturalist.org/photos/613365899",
+      "https://www.inaturalist.org/photos/346443787",
+      "https://www.inaturalist.org/photos/178049196",
+      "https://www.inaturalist.org/photos/178049269",
+      "https://www.inaturalist.org/photos/623070599"
+    ]
   }
 ]
