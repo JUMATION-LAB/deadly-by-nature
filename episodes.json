@@ -63,5 +63,28 @@
       "https://commons.wikimedia.org/wiki/File:Bitis_arietans_arietans_121790197.jpg",
       "https://commons.wikimedia.org/wiki/File:Bitis_arietans_175369283.jpg"
     ]
+  },
+  {
+    "episode": 5,
+    "species": "Crotalus horridus",
+    "title": "Timber Rattlesnake: Its Venom Can Stop You Breathing",
+    "duration_seconds": 76.542,
+    "mp4_bytes": 14666715,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-005",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-005/episode-05.mp4",
+    "poster": "episode-05.jpg",
+    "captions": "episode-05.vtt",
+    "credits": "credits-05.txt",
+    "sources": [
+      "https://nationalzoo.si.edu/animals/timber-rattlesnake",
+      "https://srelherp.uga.edu/snakes/canebrake-timber-rattlesnake/",
+      "https://commons.wikimedia.org/wiki/File:Timber_rattlesnake_%28Crotalus_horridus%29_in_Pennsylvania.webm",
+      "https://commons.wikimedia.org/wiki/File:Crotalus_horridus_%281%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Timber_rattlesnake_at_den_site_Crotalus_horridus.jpg",
+      "https://commons.wikimedia.org/wiki/File:Crotalus_horridus_293691542.jpg",
+      "https://commons.wikimedia.org/wiki/File:Timber_rattlesnake_%28Crotalus_horridus%29_by_William_Powell%2C_USFWS_%2852459087793%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Crotalus_horridus_%284%29.jpg"
+    ]
   }
 ]
