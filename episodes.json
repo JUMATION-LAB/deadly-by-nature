@@ -907,5 +907,32 @@
       "https://doi.org/10.1371/journal.pbio.3001031.s001",
       "https://doi.org/10.1371/journal.pbio.3001031.s002"
     ]
+  },
+  {
+    "episode": 38,
+    "species": "Dispholidus typus",
+    "title": "Boomslang: The Venom That Stops Blood Clotting",
+    "duration_seconds": 91.042,
+    "mp4_bytes": 8527984,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-038",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-038/episode-38.mp4",
+    "poster": "episode-38.jpg",
+    "captions": "episode-38.vtt",
+    "credits": "credits-38.txt",
+    "sources": [
+      "https://www.africansnakebiteinstitute.com/snake/african-snakes-boomslang/",
+      "https://pubmed.ncbi.nlm.nih.gov/34476966/",
+      "https://pubmed.ncbi.nlm.nih.gov/37984680/",
+      "https://pubmed.ncbi.nlm.nih.gov/27138661/",
+      "https://www.inaturalist.org/photos/638185376",
+      "https://www.inaturalist.org/photos/179909053",
+      "https://www.inaturalist.org/photos/107709384",
+      "https://www.inaturalist.org/photos/30182660",
+      "https://www.inaturalist.org/photos/732538316",
+      "https://www.inaturalist.org/photos/58980023",
+      "https://www.inaturalist.org/photos/47464",
+      "https://www.inaturalist.org/photos/47465"
+    ]
   }
 ]
