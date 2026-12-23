@@ -730,5 +730,30 @@
       "https://commons.wikimedia.org/wiki/File:Gymnothorax_javanicus_459659682.jpg",
       "https://commons.wikimedia.org/wiki/File:Gymnothorax_javanicus_452062135.jpg"
     ]
+  },
+  {
+    "episode": 31,
+    "species": "Arilus cristatus",
+    "title": "Wheel Bug: The Insect Assassin With a Piercing Beak",
+    "duration_seconds": 85.417,
+    "mp4_bytes": 9508511,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-031",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-031/episode-31.mp4",
+    "poster": "episode-31.jpg",
+    "captions": "episode-31.vtt",
+    "credits": "credits-31.txt",
+    "sources": [
+      "https://ask.ifas.ufl.edu/publication/in243",
+      "https://entomology.mgcafe.uky.edu/ef705",
+      "https://extension.illinois.edu/blogs/good-growing/2022-10-07-wheel-bugs-good-bugs-painful-bite",
+      "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/3104/3104-1585/3104-1585.html",
+      "https://commons.wikimedia.org/wiki/File:Wheel_bug_assassin_bug_vs._silver-spotted_skipper_caterpillar.webm",
+      "https://commons.wikimedia.org/wiki/File:Wheel_bug_%28Arilus_cristatus%29_in_Maryland.webm",
+      "https://commons.wikimedia.org/wiki/File:Arilus_cristatus_-_Wheel_Bug_-_Assassin_Bug_%2842674125980%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Arilus_cristatus_P1070380a.jpg",
+      "https://commons.wikimedia.org/wiki/File:Wheel_Bug_Nymph._Arilus_cristatus_%2824726140548%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Wheel_Bug_%28Arilus_cristatus%29_%2822655158366%29.jpg"
+    ]
   }
 ]
