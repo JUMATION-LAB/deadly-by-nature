@@ -1816,5 +1816,32 @@
       "https://www.inaturalist.org/photos/506381864",
       "https://www.inaturalist.org/photos/718866603"
     ]
+  },
+  {
+    "episode": 72,
+    "species": "Hydrophis platurus",
+    "title": "Yellow-Bellied Sea Snake: The Venomous Hunter That Lives at Sea",
+    "duration_seconds": 88.542,
+    "mp4_bytes": 7998570,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-072",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-072/episode-72.mp4",
+    "poster": "episode-72.jpg",
+    "captions": "episode-72.vtt",
+    "credits": "credits-72.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/reptiles/yellow-bellied-sea-snake/",
+      "https://www.waikikiaquarium.org/experience/animal-guide/reptiles/yellow-bellied-sea-snake/",
+      "https://doi.org/10.1371/journal.pone.0212099",
+      "https://www.reptiles.org.nz/herpetofauna/native/hydrophis-platurus",
+      "https://www.inaturalist.org/photos/741716",
+      "https://www.inaturalist.org/photos/343063744",
+      "https://www.inaturalist.org/photos/352988675",
+      "https://www.inaturalist.org/photos/352988688",
+      "https://www.inaturalist.org/photos/344567886",
+      "https://www.inaturalist.org/photos/344567903",
+      "https://www.inaturalist.org/photos/350223728",
+      "https://www.inaturalist.org/photos/611985789"
+    ]
   }
 ]
