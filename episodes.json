@@ -1253,5 +1253,31 @@
       "https://www.inaturalist.org/photos/288035450",
       "https://www.inaturalist.org/photos/132105370"
     ]
+  },
+  {
+    "episode": 51,
+    "species": "Antrozous pallidus",
+    "title": "Pallid Bat: The Bat That Hunts Venomous Scorpions",
+    "duration_seconds": 92.5,
+    "mp4_bytes": 9821014,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-051",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-051/episode-51.mp4",
+    "poster": "episode-51.jpg",
+    "captions": "episode-51.vtt",
+    "credits": "credits-51.txt",
+    "sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0183215",
+      "https://www.batcon.org/bat/antrozous-pallidus-2/",
+      "https://wdfw.wa.gov/species-habitats/species/antrozous-pallidus",
+      "https://www.cdc.gov/rabies/prevention/bats.html",
+      "https://www.inaturalist.org/photos/199032992",
+      "https://www.inaturalist.org/photos/729483",
+      "https://www.inaturalist.org/photos/729535",
+      "https://www.inaturalist.org/photos/288114506",
+      "https://www.inaturalist.org/photos/266461286",
+      "https://www.inaturalist.org/photos/305985989",
+      "https://doi.org/10.1371/journal.pone.0183215.s001"
+    ]
   }
 ]
