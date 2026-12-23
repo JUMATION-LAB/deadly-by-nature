@@ -2257,5 +2257,33 @@
       "https://www.inaturalist.org/photos/540604234",
       "https://www.inaturalist.org/photos/540604239"
     ]
+  },
+  {
+    "episode": 88,
+    "species": "Toxopneustes pileolus",
+    "title": "Flower Urchin: The Venomous Flowers Beneath the Sea",
+    "duration_seconds": 89.208,
+    "mp4_bytes": 9528357,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-088",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-088/episode-88.mp4",
+    "poster": "episode-88.jpg",
+    "captions": "episode-88.vtt",
+    "credits": "credits-88.txt",
+    "sources": [
+      "https://ocean.si.edu/ocean-life/invertebrates/sea-stars-urchins-and-relatives",
+      "https://doi.org/10.3390/md23060253",
+      "https://www.nmns.edu.tw/en/our-research/featured/Collection-E00425/",
+      "https://www.surg.org.au/species/toxopneustes-pileolus-lamarck-1816/",
+      "https://dan.org/health-medicine/health-resources/diseases-conditions/sea-urchins/",
+      "https://www.inaturalist.org/photos/60446385",
+      "https://www.inaturalist.org/photos/535164111",
+      "https://www.inaturalist.org/photos/535164106",
+      "https://www.inaturalist.org/photos/265444038",
+      "https://www.inaturalist.org/photos/447007790",
+      "https://www.inaturalist.org/photos/104392422",
+      "https://www.inaturalist.org/photos/602197722",
+      "https://www.inaturalist.org/photos/334289203"
+    ]
   }
 ]
