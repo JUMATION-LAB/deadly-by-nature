@@ -2480,5 +2480,32 @@
       "https://www.inaturalist.org/photos/680974238",
       "https://www.inaturalist.org/photos/683553496"
     ]
+  },
+  {
+    "episode": 96,
+    "species": "Arothron hispidus",
+    "title": "Pufferfish: The Deadly Poison Behind That Innocent Face",
+    "duration_seconds": 94.917,
+    "mp4_bytes": 9274698,
+    "repository": "JUMATION-LAB/deadly-by-nature-media-002",
+    "tag": "episode-096",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature-media-002/releases/download/episode-096/episode-96.mp4",
+    "poster": "episode-96.jpg",
+    "captions": "episode-96.vtt",
+    "credits": "credits-96.txt",
+    "sources": [
+      "https://www.aquarium-larochelle.com/en/species-encyclopedia/white-spotted-puffer/",
+      "https://www.fishbase.se/summary/5425",
+      "https://pubmed.ncbi.nlm.nih.gov/26343722/",
+      "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html",
+      "https://www.inaturalist.org/photos/554162036",
+      "https://www.inaturalist.org/photos/434550032",
+      "https://www.inaturalist.org/photos/434551657",
+      "https://www.inaturalist.org/photos/114906311",
+      "https://www.inaturalist.org/photos/452166705",
+      "https://www.inaturalist.org/photos/269241022",
+      "https://www.inaturalist.org/photos/287038433",
+      "https://www.inaturalist.org/photos/449856126"
+    ]
   }
 ]
