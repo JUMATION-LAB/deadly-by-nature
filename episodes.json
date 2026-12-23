@@ -1358,5 +1358,34 @@
       "https://www.inaturalist.org/photos/612390328",
       "https://doi.org/10.1371/journal.pone.0047867.s001"
     ]
+  },
+  {
+    "episode": 55,
+    "species": "Bungarus flaviceps",
+    "title": "Red-Headed Krait: Red Head, Deadly Venom",
+    "duration_seconds": 84.458,
+    "mp4_bytes": 8255436,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-055",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-055/episode-55.mp4",
+    "poster": "episode-55.jpg",
+    "captions": "episode-55.vtt",
+    "credits": "credits-55.txt",
+    "sources": [
+      "https://www.mybis.gov.my/art/1021",
+      "https://royaltigerreserve.my/meet-the-red-headed-krait/",
+      "https://pubmed.ncbi.nlm.nih.gov/35717758/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11008851/",
+      "https://reptile-database.reptarium.cz/Bungarus/flaviceps",
+      "https://www.inaturalist.org/photos/630407198",
+      "https://www.inaturalist.org/photos/630407116",
+      "https://www.inaturalist.org/photos/630407200",
+      "https://www.inaturalist.org/photos/612890981",
+      "https://www.inaturalist.org/photos/191365952",
+      "https://www.inaturalist.org/photos/191365969",
+      "https://www.inaturalist.org/photos/543311003",
+      "https://www.inaturalist.org/photos/543311035",
+      "https://www.inaturalist.org/photos/103225564"
+    ]
   }
 ]
