@@ -2118,5 +2118,32 @@
       "https://www.inaturalist.org/photos/28642159",
       "https://www.inaturalist.org/photos/439902851"
     ]
+  },
+  {
+    "episode": 83,
+    "species": "Casuarius casuarius",
+    "title": "Southern Cassowary: The Rainforest Bird With Dangerous Claws",
+    "duration_seconds": 89.5,
+    "mp4_bytes": 8297270,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-083",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-083/episode-83.mp4",
+    "poster": "episode-83.jpg",
+    "captions": "episode-83.vtt",
+    "credits": "credits-83.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/birds/southern-cassowary/",
+      "https://www.qld.gov.au/environment/plants-animals/conservation/threatened-species/featured-projects/southern-cassowary",
+      "https://doi.org/10.1111/j.1469-7998.1999.tb01206.x",
+      "https://www.dcceew.gov.au/environment/biodiversity/threatened/recovery-plans/recovery-plan-southern-cassowary-casuarius-casuarius-johnsonii",
+      "https://www.inaturalist.org/photos/346814464",
+      "https://www.inaturalist.org/photos/161203172",
+      "https://www.inaturalist.org/photos/631309374",
+      "https://www.inaturalist.org/photos/164533827",
+      "https://www.inaturalist.org/photos/395138117",
+      "https://www.inaturalist.org/photos/559082018",
+      "https://www.inaturalist.org/photos/520510084",
+      "https://www.inaturalist.org/photos/332689174"
+    ]
   }
 ]
