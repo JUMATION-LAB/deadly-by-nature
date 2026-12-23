@@ -673,5 +673,33 @@
       "https://commons.wikimedia.org/wiki/File:Crotalus_oreganus_oreganus_176424706.jpg",
       "https://commons.wikimedia.org/wiki/File:Crotalus_oreganus_oreganus_438910482.jpg"
     ]
+  },
+  {
+    "episode": 29,
+    "species": "Dendroaspis polylepis",
+    "title": "Black Mamba: The Venom That Can Stop Your Breathing",
+    "duration_seconds": 90.75,
+    "mp4_bytes": 7475156,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-029",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-029/episode-29.mp4",
+    "poster": "episode-29.jpg",
+    "captions": "episode-29.vtt",
+    "credits": "credits-29.txt",
+    "sources": [
+      "https://www.africansnakebiteinstitute.com/snake/african-snakes-black-mamba/",
+      "https://animaldiversity.org/accounts/Dendroaspis_polylepis/",
+      "https://pubmed.ncbi.nlm.nih.gov/25688917/",
+      "https://pubmed.ncbi.nlm.nih.gov/34219550/",
+      "https://pubmed.ncbi.nlm.nih.gov/22142525/",
+      "https://commons.wikimedia.org/wiki/File:Dendroaspis_polylepis_striking.JPG",
+      "https://commons.wikimedia.org/wiki/File:Dendroaspis_polylepis.jpg",
+      "https://commons.wikimedia.org/wiki/File:Dendroaspis_polylepis_head.jpg",
+      "https://commons.wikimedia.org/wiki/File:Dendroaspis_polylepis_%281%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Black_mamba_snake_dendroaspis_polylepis.jpg",
+      "https://commons.wikimedia.org/wiki/File:Black_mamba.jpg",
+      "https://commons.wikimedia.org/wiki/File:Dendroaspis_polylepis_eating.JPG",
+      "https://commons.wikimedia.org/wiki/File:Dendroaspis_polylepis_%2812%29.jpg"
+    ]
   }
 ]
