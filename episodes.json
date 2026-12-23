@@ -1843,5 +1843,33 @@
       "https://www.inaturalist.org/photos/350223728",
       "https://www.inaturalist.org/photos/611985789"
     ]
+  },
+  {
+    "episode": 73,
+    "species": "Promachus rufipes",
+    "title": "Red-Footed Cannibalfly: The Fly That Hunts Bees",
+    "duration_seconds": 94.167,
+    "mp4_bytes": 7610294,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-073",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-073/episode-73.mp4",
+    "poster": "episode-73.jpg",
+    "captions": "episode-73.vtt",
+    "credits": "credits-73.txt",
+    "sources": [
+      "https://ask.extension.org/kb/faq.php?id=716934",
+      "https://mdc.mo.gov/discover-nature/field-guide/robber-flies",
+      "https://entomology.ces.ncsu.edu/biological-control-information-center/beneficial-predators/robber-fly/",
+      "https://doi.org/10.3390/toxins10010029",
+      "https://robberfly.org/promachus/",
+      "https://www.inaturalist.org/photos/223227124",
+      "https://www.inaturalist.org/photos/297822302",
+      "https://www.inaturalist.org/photos/226771704",
+      "https://www.inaturalist.org/photos/157976954",
+      "https://www.inaturalist.org/photos/30060608",
+      "https://www.inaturalist.org/photos/252282058",
+      "https://www.inaturalist.org/photos/454503931",
+      "https://www.inaturalist.org/photos/88370728"
+    ]
   }
 ]
