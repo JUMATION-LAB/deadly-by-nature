@@ -2313,5 +2313,32 @@
       "https://www.inaturalist.org/photos/758060674",
       "https://www.inaturalist.org/photos/537417244"
     ]
+  },
+  {
+    "episode": 90,
+    "species": "Gloydius blomhoffii",
+    "title": "Mamushi: Japan's Hidden Kidney-Damaging Viper",
+    "duration_seconds": 86.083,
+    "mp4_bytes": 9190275,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-090",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-090/episode-90.mp4",
+    "poster": "episode-90.jpg",
+    "captions": "episode-90.vtt",
+    "credits": "credits-90.txt",
+    "sources": [
+      "https://repository.kulib.kyoto-u.ac.jp/items/921cbe42-aea6-4343-ba8c-ef51b9bb9077",
+      "https://www.jstage.jst.go.jp/article/jjrm/68/4/68_468/_article/-char/en",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5938495/",
+      "https://www.sciencedirect.com/science/article/pii/S0041010120304050",
+      "https://www.inaturalist.org/photos/91425566",
+      "https://www.inaturalist.org/photos/719237146",
+      "https://www.inaturalist.org/photos/719237338",
+      "https://www.inaturalist.org/photos/543288050",
+      "https://www.inaturalist.org/photos/412960081",
+      "https://www.inaturalist.org/photos/314262506",
+      "https://www.inaturalist.org/photos/297954991",
+      "https://www.inaturalist.org/photos/709330726"
+    ]
   }
 ]
