@@ -490,5 +490,32 @@
       "https://commons.wikimedia.org/wiki/File:Laticauda_colubrina_114470428.jpg",
       "https://commons.wikimedia.org/wiki/File:Laticauda_colubrina_%28Wakatobi%29.jpg"
     ]
+  },
+  {
+    "episode": 22,
+    "species": "Odontodactylus scyllarus",
+    "title": "Peacock Mantis Shrimp: The Shell-Smashing Predator",
+    "duration_seconds": 75.5,
+    "mp4_bytes": 9206155,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-022",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-022/episode-22.mp4",
+    "poster": "episode-22.jpg",
+    "captions": "episode-22.vtt",
+    "credits": "credits-22.txt",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/15103366/",
+      "https://pubmed.ncbi.nlm.nih.gov/16169943/",
+      "https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/mechanics-of-movement-mantis-shrimp/",
+      "https://museum.wa.gov.au/explore/blogs/andrew-hosie/creature-feature-peacock-mantis-shrimp/index.html",
+      "https://www.georgiaaquarium.org/animal/peacock-mantis-shrimp/",
+      "https://commons.wikimedia.org/wiki/File:Peacock_mantis_shrimp_%28Odontodactylus_scyllarus%29.webm",
+      "https://commons.wikimedia.org/wiki/File:OdontodactylusScyllarus.jpg",
+      "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_347316168.jpg",
+      "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_64173397.jpg",
+      "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_%2814326467056%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_43550654.jpg"
+    ]
   }
 ]
