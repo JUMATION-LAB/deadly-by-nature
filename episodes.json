@@ -701,5 +701,34 @@
       "https://commons.wikimedia.org/wiki/File:Dendroaspis_polylepis_eating.JPG",
       "https://commons.wikimedia.org/wiki/File:Dendroaspis_polylepis_%2812%29.jpg"
     ]
+  },
+  {
+    "episode": 30,
+    "species": "Gymnothorax javanicus",
+    "title": "Giant Moray: The Predator With Two Sets of Jaws",
+    "duration_seconds": 84.917,
+    "mp4_bytes": 12499329,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-030",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-030/episode-30.mp4",
+    "poster": "episode-30.jpg",
+    "captions": "episode-30.vtt",
+    "credits": "credits-30.txt",
+    "sources": [
+      "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=360&genusname=Gymnothorax&speciesname=javanicus",
+      "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.0040431",
+      "https://pubmed.ncbi.nlm.nih.gov/17805293/",
+      "https://pubmed.ncbi.nlm.nih.gov/18196573/",
+      "https://pubmed.ncbi.nlm.nih.gov/1739216/",
+      "https://commons.wikimedia.org/wiki/File:Gymnothorax_javanicus_%28by_night%29.webm",
+      "https://commons.wikimedia.org/wiki/File:Interspecific-Communicative-and-Coordinated-Hunting-between-Groupers-and-Giant-Moray-Eels-in-the-pbio.0040431.sv004.ogv",
+      "https://commons.wikimedia.org/wiki/File:Giant_Moray_%28Gymnothorax_javanicus%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Mur%C3%A8ne_javanaise_%28Gymnothorax_javanicus%29_%28Ifremer_00618-72966_-_28903%29.jpg",
+      "https://commons.wikimedia.org/wiki/File:Moray6.jpg",
+      "https://commons.wikimedia.org/wiki/File:Moray_eel_komodo.jpg",
+      "https://commons.wikimedia.org/wiki/File:Gymnothorax_javanicus_451602967.jpg",
+      "https://commons.wikimedia.org/wiki/File:Gymnothorax_javanicus_459659682.jpg",
+      "https://commons.wikimedia.org/wiki/File:Gymnothorax_javanicus_452062135.jpg"
+    ]
   }
 ]
