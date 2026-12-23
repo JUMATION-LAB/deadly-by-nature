@@ -1093,5 +1093,34 @@
       "https://www.inaturalist.org/photos/481742056",
       "https://www.inaturalist.org/photos/127651323"
     ]
+  },
+  {
+    "episode": 45,
+    "species": "Calliophis bivirgatus",
+    "title": "Blue Coral Snake: Venom That Causes Muscle Spasms",
+    "duration_seconds": 100.667,
+    "mp4_bytes": 11009304,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-045",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-045/episode-45.mp4",
+    "poster": "episode-45.jpg",
+    "captions": "episode-45.vtt",
+    "credits": "credits-45.txt",
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/fauna/4/8/481",
+      "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2024/09/NIS-2024-0064.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/27763551/",
+      "https://www.mdpi.com/2072-6651/13/2/124",
+      "https://www.inaturalist.org/photos/626127607",
+      "https://www.inaturalist.org/photos/543230416",
+      "https://www.inaturalist.org/photos/122252109",
+      "https://www.inaturalist.org/photos/231597684",
+      "https://www.inaturalist.org/photos/327007905",
+      "https://www.inaturalist.org/photos/327007925",
+      "https://www.inaturalist.org/photos/327902152",
+      "https://www.inaturalist.org/photos/327902253",
+      "https://www.inaturalist.org/photos/103224648",
+      "https://www.inaturalist.org/photos/558395642"
+    ]
   }
 ]
