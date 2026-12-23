@@ -462,5 +462,33 @@
       "https://commons.wikimedia.org/wiki/File:Pseudocerastes_urarachnoides.jpeg",
       "https://commons.wikimedia.org/wiki/File:Pseudocerastes_urarachnoides_2011.jpg"
     ]
+  },
+  {
+    "episode": 21,
+    "species": "Laticauda colubrina",
+    "title": "Banded Sea Krait: A Bite Can Stop Breathing",
+    "duration_seconds": 73.708,
+    "mp4_bytes": 8970441,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-021",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-021/episode-21.mp4",
+    "poster": "episode-21.jpg",
+    "captions": "episode-21.vtt",
+    "credits": "credits-21.txt",
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/fauna/2/4/247",
+      "https://journals.australian.museum/cogger-and-heatwole-2006-rec-aust-mus-582-245256/",
+      "https://pubmed.ncbi.nlm.nih.gov/28688916/",
+      "https://pubmed.ncbi.nlm.nih.gov/33833198/",
+      "https://animaldiversity.org/accounts/Laticauda_colubrina/",
+      "https://commons.wikimedia.org/wiki/File:Colubrine_sea_krait_%28Laticauda_colubrina%29.webm",
+      "https://commons.wikimedia.org/wiki/File:Sea_Snake_eating_Moray_Eel%2C_Fiji_%28Laticauda_colubrina_vs._Gymnothorax_sp.%29.webm",
+      "https://commons.wikimedia.org/wiki/File:Laticauda_colubrina.jpg",
+      "https://commons.wikimedia.org/wiki/File:Laticauda_colubrina_92202042.jpg",
+      "https://commons.wikimedia.org/wiki/File:Laticauda_colubrina_9098967.jpg",
+      "https://commons.wikimedia.org/wiki/File:Laticauda_colubrina_59741742.jpg",
+      "https://commons.wikimedia.org/wiki/File:Laticauda_colubrina_114470428.jpg",
+      "https://commons.wikimedia.org/wiki/File:Laticauda_colubrina_%28Wakatobi%29.jpg"
+    ]
   }
 ]
