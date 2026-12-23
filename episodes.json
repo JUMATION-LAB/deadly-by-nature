@@ -1174,5 +1174,29 @@
       "https://www.inaturalist.org/photos/107508666",
       "https://www.inaturalist.org/photos/123510285"
     ]
+  },
+  {
+    "episode": 48,
+    "species": "Silurus glanis",
+    "title": "Wels Catfish: This Giant Fish Hunts Birds",
+    "duration_seconds": 89.0,
+    "mp4_bytes": 19780996,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-048",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-048/episode-48.mp4",
+    "poster": "episode-48.jpg",
+    "captions": "episode-48.vtt",
+    "credits": "credits-48.txt",
+    "sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0050840",
+      "https://lifepredator.eu/wels-catfish/",
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=276&id=289",
+      "https://www.inaturalist.org/photos/720834292",
+      "https://www.inaturalist.org/photos/197021318",
+      "https://www.inaturalist.org/photos/217361594",
+      "https://www.inaturalist.org/photos/58448064",
+      "https://www.inaturalist.org/photos/665743425",
+      "https://doi.org/10.1371/journal.pone.0050840.s002"
+    ]
   }
 ]
