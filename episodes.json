@@ -1871,5 +1871,33 @@
       "https://www.inaturalist.org/photos/454503931",
       "https://www.inaturalist.org/photos/88370728"
     ]
+  },
+  {
+    "episode": 74,
+    "species": "Tityus serrulatus",
+    "title": "Brazilian Yellow Scorpion: No Mate Needed",
+    "duration_seconds": 91.75,
+    "mp4_bytes": 8153022,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-074",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-074/episode-74.mp4",
+    "poster": "episode-74.jpg",
+    "captions": "episode-74.vtt",
+    "credits": "credits-74.txt",
+    "sources": [
+      "https://doi.org/10.1371/journal.pone.0214075",
+      "https://pubmed.ncbi.nlm.nih.gov/25011046/",
+      "https://pubmed.ncbi.nlm.nih.gov/39294555/",
+      "https://www.scielo.br/j/rsbmt/a/r4mcRwtPVJddKFmfXjLxsYC/",
+      "https://doi.org/10.1186/s40409-018-0139-x",
+      "https://www.inaturalist.org/photos/595870085",
+      "https://www.inaturalist.org/photos/630194101",
+      "https://www.inaturalist.org/photos/630194138",
+      "https://www.inaturalist.org/photos/308325552",
+      "https://www.inaturalist.org/photos/26919446",
+      "https://www.inaturalist.org/photos/344354886",
+      "https://www.inaturalist.org/photos/548671834",
+      "https://www.inaturalist.org/photos/729217810"
+    ]
   }
 ]
