@@ -1734,5 +1734,33 @@
       "https://www.inaturalist.org/photos/395621547",
       "https://www.inaturalist.org/photos/763845894"
     ]
+  },
+  {
+    "episode": 69,
+    "species": "Rhabdophis tigrinus",
+    "title": "Tiger Keelback: The Snake That Steals Poison",
+    "duration_seconds": 86.625,
+    "mp4_bytes": 7612742,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-069",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-069/episode-69.mp4",
+    "poster": "episode-69.jpg",
+    "captions": "episode-69.vtt",
+    "credits": "credits-69.txt",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/17284596/",
+      "https://pubmed.ncbi.nlm.nih.gov/23853424/",
+      "https://pubmed.ncbi.nlm.nih.gov/25908983/",
+      "https://www.jstage.jst.go.jp/article/kjm/advpub/0/advpub_2016-0017-IR/_html",
+      "https://reptile-database.reptarium.cz/front.front/species?genus=rhabdophis&species=tigrinus",
+      "https://www.inaturalist.org/photos/217767675",
+      "https://www.inaturalist.org/photos/137108339",
+      "https://www.inaturalist.org/photos/137108344",
+      "https://www.inaturalist.org/photos/658996281",
+      "https://www.inaturalist.org/photos/566576969",
+      "https://www.inaturalist.org/photos/282343809",
+      "https://www.inaturalist.org/photos/282343842",
+      "https://www.inaturalist.org/photos/640471897"
+    ]
   }
 ]
