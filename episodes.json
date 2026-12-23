@@ -236,5 +236,30 @@
       "https://commons.wikimedia.org/wiki/File:African_Elephant_%28Loxodonta_africana%29_bull_with_long_tusks_..._%2850138452911%29.jpg",
       "https://commons.wikimedia.org/wiki/File:African_bush_elephant_Image01.jpg"
     ]
+  },
+  {
+    "episode": 12,
+    "species": "Latrodectus hesperus",
+    "title": "Western Black Widow: Venom That Affects Your Nerves",
+    "duration_seconds": 76.542,
+    "mp4_bytes": 8349611,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-012",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-012/episode-12.mp4",
+    "poster": "episode-12.jpg",
+    "captions": "episode-12.vtt",
+    "credits": "credits-12.txt",
+    "sources": [
+      "https://agsci.colostate.edu/agbio/ipm-pests/32655-2/",
+      "https://ipm.ucanr.edu/home-and-landscape/widow-spiders-and-their-relatives/",
+      "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/poisonings-envenomations-and-toxic-exposures-during-travel.html",
+      "https://www.medlineplus.gov/ency/article/002858.htm",
+      "https://commons.wikimedia.org/wiki/File:Western_black_widow_spider_and_egg_sac.webm",
+      "https://commons.wikimedia.org/wiki/File:Western_Black_Widow_in_San_Jose_dllu.jpg",
+      "https://commons.wikimedia.org/wiki/File:Western_black_widow_side_view.jpg",
+      "https://commons.wikimedia.org/wiki/File:LatrodectusHesperus_1069.JPG",
+      "https://commons.wikimedia.org/wiki/File:Black-widow-hourglass-eggsac-flowerpot.jpg",
+      "https://commons.wikimedia.org/wiki/File:LatrodectusHesperusImmatureFemale.jpg"
+    ]
   }
 ]
