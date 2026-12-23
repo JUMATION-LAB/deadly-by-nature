@@ -1762,5 +1762,32 @@
       "https://www.inaturalist.org/photos/282343842",
       "https://www.inaturalist.org/photos/640471897"
     ]
+  },
+  {
+    "episode": 70,
+    "species": "Bungarus candidus",
+    "title": "Malayan Krait: The Painless Bite That Can Stop Breathing",
+    "duration_seconds": 88.042,
+    "mp4_bytes": 9147271,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-070",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-070/episode-70.mp4",
+    "poster": "episode-70.jpg",
+    "captions": "episode-70.vtt",
+    "credits": "credits-70.txt",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6145358/",
+      "https://pubmed.ncbi.nlm.nih.gov/11990168/",
+      "https://pubmed.ncbi.nlm.nih.gov/31887191/",
+      "https://ugm.ac.id/en/news/malayan-krait-bites-can-cause-paralysis-ugm-expert-warns/",
+      "https://www.inaturalist.org/photos/675769611",
+      "https://www.inaturalist.org/photos/280594043",
+      "https://www.inaturalist.org/photos/280594055",
+      "https://www.inaturalist.org/photos/319542652",
+      "https://www.inaturalist.org/photos/233468481",
+      "https://www.inaturalist.org/photos/448073806",
+      "https://www.inaturalist.org/photos/448073825",
+      "https://www.inaturalist.org/photos/55554867"
+    ]
   }
 ]
