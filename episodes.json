@@ -1899,5 +1899,32 @@
       "https://www.inaturalist.org/photos/548671834",
       "https://www.inaturalist.org/photos/729217810"
     ]
+  },
+  {
+    "episode": 75,
+    "species": "Odontomachus brunneus",
+    "title": "Florida Trap-Jaw Ant: The Ant That Launches Itself With Its Jaws",
+    "duration_seconds": 91.667,
+    "mp4_bytes": 9024270,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-075",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-075/episode-75.mp4",
+    "poster": "episode-75.jpg",
+    "captions": "episode-75.vtt",
+    "credits": "credits-75.txt",
+    "sources": [
+      "https://doi.org/10.1371/journal.pone.0124871",
+      "https://mississippientomologicalmuseum.org.msstate.edu/Researchtaxapages/Formicidaepages/genericpages/Odontomachus.brunneus.htm",
+      "https://i5k.nal.usda.gov/bio_data/836536",
+      "https://blogs.ifas.ufl.edu/escambiaco/2019/03/14/a-new-ant-experience-in-the-landscape/",
+      "https://www.inaturalist.org/photos/57209311",
+      "https://www.inaturalist.org/photos/57209684",
+      "https://www.inaturalist.org/photos/57209685",
+      "https://www.inaturalist.org/photos/42842265",
+      "https://www.inaturalist.org/photos/672867171",
+      "https://www.inaturalist.org/photos/672851268",
+      "https://www.inaturalist.org/photos/456931843",
+      "https://doi.org/10.1371/journal.pone.0124871.s002"
+    ]
   }
 ]
