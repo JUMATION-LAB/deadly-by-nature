@@ -1622,5 +1622,34 @@
       "https://www.inaturalist.org/photos/13634444",
       "https://www.inaturalist.org/photos/544306293"
     ]
+  },
+  {
+    "episode": 65,
+    "species": "Desmodus rotundus",
+    "title": "Common Vampire Bat: A Real Vampire, A Deadly Disease",
+    "duration_seconds": 94.917,
+    "mp4_bytes": 8481313,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-065",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-065/episode-65.mp4",
+    "poster": "episode-65.jpg",
+    "captions": "episode-65.vtt",
+    "credits": "credits-65.txt",
+    "sources": [
+      "https://www.batcon.org/bat/desmodus-rotundus-2/",
+      "https://www.nature.com/articles/s41597-022-01140-9",
+      "https://doi.org/10.1186/1741-7007-4-18",
+      "https://www.paho.org/sites/default/files/programaregional-prevencion-rabia_eng_0.pdf",
+      "https://www.who.int/news-room/fact-sheets/detail/rabies/",
+      "https://www.cdc.gov/rabies/prevention/bats.html",
+      "https://www.inaturalist.org/photos/149103976",
+      "https://www.inaturalist.org/photos/98288211",
+      "https://www.inaturalist.org/photos/98288394",
+      "https://www.inaturalist.org/photos/149104067",
+      "https://www.inaturalist.org/photos/113414515",
+      "https://www.inaturalist.org/photos/499939615",
+      "https://www.inaturalist.org/photos/499939511",
+      "https://doi.org/10.1186/1741-7007-4-18"
+    ]
   }
 ]
