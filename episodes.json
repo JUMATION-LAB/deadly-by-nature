@@ -830,5 +830,32 @@
       "https://www.inaturalist.org/photos/53067283",
       "https://www.inaturalist.org/photos/124441947"
     ]
+  },
+  {
+    "episode": 35,
+    "species": "Bitis gabonica",
+    "title": "Gaboon Viper: The Snake With the Longest Fangs",
+    "duration_seconds": 86.375,
+    "mp4_bytes": 11267122,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-035",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-035/episode-35.mp4",
+    "poster": "episode-35.jpg",
+    "captions": "episode-35.vtt",
+    "credits": "credits-35.txt",
+    "sources": [
+      "https://nationalzoo.si.edu/animals/gaboon-viper",
+      "https://www.africansnakebiteinstitute.com/snake/african-snakes-gaboon-adder/",
+      "https://pubmed.ncbi.nlm.nih.gov/17357384/",
+      "https://pubmed.ncbi.nlm.nih.gov/6395443/",
+      "https://www.inaturalist.org/photos/15695715",
+      "https://www.inaturalist.org/photos/15695713",
+      "https://www.inaturalist.org/photos/15572304",
+      "https://www.inaturalist.org/photos/624635284",
+      "https://www.inaturalist.org/photos/624635332",
+      "https://www.inaturalist.org/photos/467119467",
+      "https://www.inaturalist.org/photos/171300495",
+      "https://www.inaturalist.org/photos/2390861"
+    ]
   }
 ]
