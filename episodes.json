@@ -649,5 +649,29 @@
       "https://commons.wikimedia.org/wiki/File:Gila.monster.arp.jpg",
       "https://commons.wikimedia.org/wiki/File:Heloderma_suspectum_-Arizona-Sonora_Desert_Museum-8f.jpg"
     ]
+  },
+  {
+    "episode": 28,
+    "species": "Crotalus oreganus oreganus",
+    "title": "Northern Pacific Rattlesnake: The Venomous Wrestling Dance",
+    "duration_seconds": 86.333,
+    "mp4_bytes": 19137585,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-028",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-028/episode-28.mp4",
+    "poster": "episode-28.jpg",
+    "captions": "episode-28.vtt",
+    "credits": "credits-28.txt",
+    "sources": [
+      "https://www.nps.gov/yose/learn/nature/rattlesnake.htm",
+      "https://pubmed.ncbi.nlm.nih.gov/8872321/",
+      "https://pubmed.ncbi.nlm.nih.gov/17896845/",
+      "https://pubmed.ncbi.nlm.nih.gov/33620669/",
+      "https://commons.wikimedia.org/wiki/File:Rattlesnake_Dance.ogv",
+      "https://commons.wikimedia.org/wiki/File:Crotalus_oreganus.jpg",
+      "https://commons.wikimedia.org/wiki/File:Crotalus_oreganus_oreganus-1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Crotalus_oreganus_oreganus_176424706.jpg",
+      "https://commons.wikimedia.org/wiki/File:Crotalus_oreganus_oreganus_438910482.jpg"
+    ]
   }
 ]
