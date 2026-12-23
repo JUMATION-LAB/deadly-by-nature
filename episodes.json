@@ -1516,5 +1516,28 @@
       "https://www.inaturalist.org/photos/429543910",
       "https://www.inaturalist.org/photos/631511521"
     ]
+  },
+  {
+    "episode": 61,
+    "species": "Hydrophis major",
+    "title": "Greater Sea Snake: Venomous Snake Hunts Venomous Fish",
+    "duration_seconds": 84.708,
+    "mp4_bytes": 10626779,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-061",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-061/episode-61.mp4",
+    "poster": "episode-61.jpg",
+    "captions": "episode-61.vtt",
+    "credits": "credits-61.txt",
+    "sources": [
+      "https://doi.org/10.1371/journal.pone.0239920",
+      "https://researchers.mq.edu.au/en/datasets/antipredator-tactics-a-kin-selection-benefit-for-defensive-spines/",
+      "https://australian.museum/learn/animals/fishes/striped-catfish-plotosus-lineatus/",
+      "https://pubmed.ncbi.nlm.nih.gov/35387331/",
+      "https://www.nhm.ac.uk/discover/sea-snakes-sea-kraits-and-their-aquatic-adaptations.html",
+      "https://doi.org/10.1371/journal.pone.0239920.g001",
+      "https://doi.org/10.1371/journal.pone.0239920.s001",
+      "https://www.inaturalist.org/photos/14869030"
+    ]
   }
 ]
