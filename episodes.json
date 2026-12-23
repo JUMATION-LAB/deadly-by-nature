@@ -857,5 +857,31 @@
       "https://www.inaturalist.org/photos/171300495",
       "https://www.inaturalist.org/photos/2390861"
     ]
+  },
+  {
+    "episode": 36,
+    "species": "Erpeton tentaculatum",
+    "title": "Tentacled Snake: The Predator That Predicts a Fish\u2019s Escape",
+    "duration_seconds": 83.167,
+    "mp4_bytes": 8452604,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-036",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-036/episode-36.mp4",
+    "poster": "episode-36.jpg",
+    "captions": "episode-36.vtt",
+    "credits": "credits-36.txt",
+    "sources": [
+      "https://nationalzoo.si.edu/animals/tentacled-snake",
+      "https://nationalzoo.si.edu/animals/news/new-zoo-tentacled-snake-babies",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0010953",
+      "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2851",
+      "https://www.inaturalist.org/photos/543312102",
+      "https://www.inaturalist.org/photos/543312133",
+      "https://www.inaturalist.org/photos/625626642",
+      "https://www.inaturalist.org/photos/625626631",
+      "https://www.inaturalist.org/photos/625626630",
+      "https://doi.org/10.1371/journal.pone.0010953.s001",
+      "https://doi.org/10.1371/journal.pone.0010953.s002"
+    ]
   }
 ]
