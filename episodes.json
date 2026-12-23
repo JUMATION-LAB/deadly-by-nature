@@ -779,5 +779,29 @@
       "https://commons.wikimedia.org/wiki/File:Gator_and_Python.jpg",
       "https://commons.wikimedia.org/wiki/File:Burmese_Python_%2811%29%2C_NPSPhoto%2C_R._Cammauf_%289101583718%29.jpg"
     ]
+  },
+  {
+    "episode": 33,
+    "species": "Carukia barnesi",
+    "title": "Irukandji: The Almost Invisible Jellyfish With a Dangerous Sting",
+    "duration_seconds": 82.375,
+    "mp4_bytes": 6160048,
+    "repository": "JUMATION-LAB/deadly-by-nature",
+    "tag": "episode-033",
+    "download": "https://github.com/JUMATION-LAB/deadly-by-nature/releases/download/episode-033/episode-33.mp4",
+    "poster": "episode-33.jpg",
+    "captions": "episode-33.vtt",
+    "credits": "credits-33.txt",
+    "sources": [
+      "https://australian.museum/learn/animals/jellyfish/irukandji-carukia-barnesi/",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0124256",
+      "https://pubmed.ncbi.nlm.nih.gov/16928389/",
+      "https://pubmed.ncbi.nlm.nih.gov/32965935/",
+      "https://eatlas.org.au/media/2929",
+      "https://eatlas.org.au/media/2930",
+      "https://doi.org/10.1371/journal.pone.0124256.s001",
+      "https://doi.org/10.1371/journal.pone.0124256.s002",
+      "https://doi.org/10.1371/journal.pone.0124256.g005"
+    ]
   }
 ]
